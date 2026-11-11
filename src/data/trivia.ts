@@ -97,6 +97,14 @@ export const TRIVIA: Trivia[] = [
   T('t44', 'medium', 'Until what date is Firefox’s free built-in VPN uncapped?', 'January 31, 2027', ['December 25, 2026', 'November 30, 2026', 'March 1, 2027'], 'Mozilla lifted the usual 50 GB monthly limit from November 10, 2026. It needs a Mozilla account and only covers traffic inside Firefox.', { to: '/browser/firefox', label: 'Open Firefox' }),
   T('t45', 'medium', 'Which password managers can the DuckDuckGo browser for Windows use as extensions?', 'Bitwarden and LastPass', ['1Password and Dashlane', 'Proton Pass and NordPass', 'Keeper and RoboForm'], 'DuckDuckGo’s help pages list both. Only one can be active at a time, and the built-in autofill turns off while it is.', { to: '/browser/duckduckgo', label: 'Open DuckDuckGo' }),
   T('t46', 'medium', 'What does Mini Window, new in Firefox 160, do?', 'Moves a tab or part of a page into an always-on-top window', ['Shrinks the whole browser to a toolbar', 'Opens a second private profile', 'Mirrors a tab to your phone'], 'It is an early version and Mozilla is asking for feedback.', { to: '/browser/firefox', label: 'Open Firefox' }),
+  T('t47', 'medium', 'How often does Firefox ship a new version since Firefox 155?', 'Every two weeks', ['Every four weeks', 'Every six weeks', 'Once a quarter'], 'Mozilla moved to a two-week cadence on September 1, 2026. Firefox 160 followed on November 10. Chrome and Edge also moved to two weeks.', { to: '/browser/firefox', label: 'Open Firefox' }),
+  T('t48', 'medium', 'Chrome 157, released in November 2026, fixed 213 security issues. How many were rated critical?', 'Seven', ['One', 'Three', 'Twelve'], 'Google said none of the patched flaws had been exploited in the wild. Chrome 158 is due two weeks later.', { to: '/browser/chrome', label: 'Open Chrome' }),
+  T('t49', 'medium', 'Edge 157 lets you sign in with which non-Microsoft account?', 'An Apple account', ['A Google account', 'A GitHub account', 'A Samsung account'], 'Edge 157 also upgrades the Copilot new tab page and retires the fading tabs setting.', { to: '/browser/edge', label: 'Open Edge' }),
+  T('t50', 'medium', 'What did Vivaldi 8.3 rebuild on desktop, Android and iOS?', 'Its ad and tracker blocker', ['Its mail client', 'Its built-in VPN', 'Its AI assistant'], 'The new blocker has per-site control and works the same on every device. Vivaldi still has no AI assistant.', { to: '/browser/vivaldi', label: 'Open Vivaldi' }),
+  T('t51', 'expert', 'Which provider did Mullvad Browser 16.0 make its default encrypted DNS?', 'Quad9', ['Cloudflare', 'Google', 'Mullvad’s own DNS'], 'Mullvad discontinued its own DNS-over-HTTPS service. Version 16.0 is also the first stable release on Firefox ESR 153.', { to: '/browser/mullvad-browser', label: 'Open Mullvad Browser' }),
+  TF('t52', 'medium', 'Opera says its PC browsers passed 100 million monthly users in October 2026.', true, 'That is up 16% in a year. Opera counts nearly 290 million monthly users across desktop and mobile.', { to: '/browser/opera', label: 'Open Opera' }),
+  T('t53', 'expert', 'Waterfox 6.7.8 added experimental support for which password system?', 'iCloud Passwords', ['1Password', 'Bitwarden', 'Google Password Manager'], 'It works on macOS 14 and later and on Windows, and needs Apple’s own password software.', { to: '/browser/waterfox', label: 'Open Waterfox' }),
+  T('t54', 'medium', 'In November 2026, which browser maker did the New York Times sue over alleged scraping for its search index?', 'Brave', ['Opera', 'Vivaldi', 'Mozilla'], 'The suit and a separate one from three other papers are allegations at an early stage; Brave had not commented in the reports.', { to: '/news', label: 'Read the news' }),
   ORDER('t43', 'expert', 'Put these engines in the order they were created, earliest first.', ['KHTML (1998)', 'WebKit (2001)', 'Blink (2013)', 'LibWeb (2022)'], 'Each of the first three grew from the one before it. LibWeb is written from scratch.', ENGINES_PAGE),
 ];
 
@@ -180,7 +188,7 @@ const GENERATORS: ((b: BrowserIndex, all: BrowserIndex[], rnd: () => number, n: 
       level: 'expert',
       title: `Which of these browsers has ${name.toLowerCase()}, according to our data?`,
       options: options(yes.name, no.map((x) => x.name), rnd),
-      explain: `${yes.name} has ${name.toLowerCase()}. ${no.map((x) => x.name).join(', ')} do not, as of our October 2026 research.`,
+      explain: `${yes.name} has ${name.toLowerCase()}. ${no.map((x) => x.name).join(', ')} do not, as of our latest research (updated November 2026).`,
       link: { to: '/matrix', label: 'Open the feature matrix' },
     };
   },

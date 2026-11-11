@@ -360,8 +360,8 @@
     ],
     "adBlocker": [
       "yes",
-      8,
-      "Built-in tracker and ad blocker"
+      8.5,
+      "Rebuilt tracker and ad blocker in 8.3"
     ],
     "cosmeticFiltering": [
       "partial",
@@ -680,8 +680,8 @@
       "documented"
     ],
     "blocking": [
-      8.5,
-      "Built-in blocker with custom lists, but no full uBlock Origin now",
+      9,
+      "Rebuilt blocker (8.3): per-site control, same on desktop and mobile",
       "documented"
     ],
     "fingerprinting": [

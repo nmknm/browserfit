@@ -340,14 +340,14 @@
       0
     ],
     "verticalTabs": [
-      "partial",
-      5,
-      "Firefox ESR 140 vertical tabs, unconfirmed in Tor build"
+      "yes",
+      7,
+      "Added in Tor Browser 15.0 (Firefox vertical tabs)"
     ],
     "tabGroups": [
-      "partial",
-      5,
-      "Firefox ESR 140 groups, unconfirmed"
+      "yes",
+      7,
+      "Added in Tor Browser 15.0 (Firefox tab groups)"
     ],
     "tabStacks": [
       "no",
@@ -665,8 +665,8 @@
       "editorial"
     ],
     "tabManagement": [
-      3,
-      "Anchor",
+      4,
+      "Vertical tabs and groups since 15.0; no split view",
       "editorial"
     ],
     "searchFreedom": [

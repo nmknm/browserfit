@@ -714,8 +714,8 @@
       "documented"
     ],
     "startup": [
-      8,
-      "Startup boost on Windows",
+      8.5,
+      "Startup boost plus Accelerated App Launch on Windows 11 (157)",
       "documented"
     ],
     "smoothness": [
@@ -849,8 +849,8 @@
       "documented"
     ],
     "passwords": [
-      7.5,
-      "Password monitor, passkeys, new key icon",
+      8,
+      "Password monitor, passkeys, key icon with notes, passport/ID autofill",
       "documented"
     ],
     "mobileApps": [

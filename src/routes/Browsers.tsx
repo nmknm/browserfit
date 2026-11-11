@@ -69,7 +69,7 @@ const FILTERS: FilterDef[] = [
     label: 'Manifest V2 / uBlock Origin',
     options: [
       { value: 'ubo', label: 'Full uBlock Origin' },
-      ...(['full', 'partial', 'temporary', 'mv3-only', 'no-extensions'] as const).map((v) => ({ value: v, label: MV2_LABEL[v] })),
+      ...(['full', 'partial', 'temporary', 'mv3-only', 'limited', 'no-extensions'] as const).map((v) => ({ value: v, label: MV2_LABEL[v] })),
     ],
     test: (b, v) => (v === 'ubo' ? b.keyFacts.ublock === 'full' : b.keyFacts.mv2.level === v),
   },

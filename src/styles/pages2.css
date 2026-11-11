@@ -14,7 +14,8 @@
 .mv2-tier--full {
   border-top-color: var(--positive);
 }
-.mv2-tier--partial {
+.mv2-tier--partial,
+.mv2-tier--limited {
   border-top-color: var(--accent);
 }
 .mv2-tier--temporary,

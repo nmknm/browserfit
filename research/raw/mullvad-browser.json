@@ -247,7 +247,7 @@
     "doh": [
       "yes",
       8,
-      "Mullvad DNS"
+      "Quad9 default since 16.0 (Mullvad DNS service discontinued); DoH or OS DNS"
     ],
     "torWindows": [
       "no",

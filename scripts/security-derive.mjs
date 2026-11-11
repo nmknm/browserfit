@@ -114,7 +114,7 @@ function deriveHttps(r) {
 
 function deriveExtVetting(r) {
   const sup = (id) => r.features?.[id]?.[0];
-  if (r.keyFacts?.mv2?.level === 'no-extensions') return 'none';
+  if (['no-extensions', 'limited'].includes(r.keyFacts?.mv2?.level)) return 'none';
   if (['yes', 'partial'].includes(sup('chromeWebStore')) || ['yes', 'partial'].includes(sup('firefoxAddons'))) return 'reviewed';
   if (r.keyFacts?.mobileExtensions?.android === 'own-store' || r.keyFacts?.mobileExtensions?.ios === 'own-store') return 'reviewed';
   if (['yes', 'partial'].includes(sup('mv2Support')) || ['yes', 'partial', 'extension'].includes(sup('userscripts'))) return 'sideload';

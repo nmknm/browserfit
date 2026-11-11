@@ -623,8 +623,8 @@
     ],
     "localAi": [
       "yes",
-      6,
-      "Local LLM download option"
+      7,
+      "WebAI runs local models for sites (Oct 2026 preview) plus local LLM downloads"
     ],
     "aiKillSwitch": [
       "partial",

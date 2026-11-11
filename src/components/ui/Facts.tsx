@@ -81,6 +81,7 @@ export const MV2_LABEL: Record<Mv2Level, string> = {
   temporary: 'MV2 for now',
   'mv3-only': 'MV3 only',
   none: 'No MV2',
+  limited: 'Limited extensions',
   'no-extensions': 'No extensions',
 };
 export const MV2_HELP: Record<Mv2Level, string> = {
@@ -89,9 +90,10 @@ export const MV2_HELP: Record<Mv2Level, string> = {
   temporary: 'MV2 still works, but removal has been announced.',
   'mv3-only': 'Only Manifest V3 extensions; uBlock Origin Lite instead of the full version.',
   none: 'No Manifest V2 support.',
+  limited: 'Only a few specific extensions work, such as password managers. There is no general extension store.',
   'no-extensions': 'No general extension support.',
 };
-const MV2_TONE: Record<Mv2Level, string> = { full: 'positive', partial: 'neutral', temporary: 'warning', 'mv3-only': 'warning', none: 'negative', 'no-extensions': 'off' };
+const MV2_TONE: Record<Mv2Level, string> = { full: 'positive', partial: 'neutral', temporary: 'warning', 'mv3-only': 'warning', none: 'negative', limited: 'neutral', 'no-extensions': 'off' };
 export function Mv2Badge({ b, small }: { b: BrowserIndex; small?: boolean }) {
   const m = b.keyFacts.mv2;
   return (

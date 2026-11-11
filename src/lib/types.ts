@@ -42,7 +42,7 @@ export type Evidence = 'measured-public' | 'documented' | 'editorial';
 
 export type SyncType = 'none' | 'local-only' | 'account' | 'e2ee' | 'self-hostable';
 export type PwLevel = 'none' | 'basic' | 'full';
-export type Mv2Level = 'full' | 'partial' | 'temporary' | 'mv3-only' | 'none' | 'no-extensions';
+export type Mv2Level = 'full' | 'partial' | 'temporary' | 'mv3-only' | 'none' | 'limited' | 'no-extensions';
 export type UboLevel = 'full' | 'lite' | 'builtin-equivalent' | 'none';
 export type MobileExt = 'none' | 'own-store' | 'chrome-web-store' | 'firefox-addons' | 'crx-sideload' | 'n/a';
 export type AiLevel = 'none' | 'opt-in' | 'on-by-default' | 'agentic';

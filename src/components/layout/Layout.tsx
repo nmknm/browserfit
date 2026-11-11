@@ -206,7 +206,7 @@ function Footer() {
         <div>
           <Wordmark />
           <p className="muted small" style={{ marginTop: 'var(--s-3)', maxWidth: '40ch' }}>
-            Independent browser comparisons. Scores are editorial assessments grounded in cited public sources, last reviewed October 2026.
+            Independent browser comparisons. Scores are editorial assessments grounded in cited public sources, last reviewed November 2026.
           </p>
           <ul className="footer__links">
             <li>

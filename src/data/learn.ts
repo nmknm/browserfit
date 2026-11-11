@@ -56,6 +56,7 @@ export const MYTHS: { myth: string; fact: string }[] = [
   { myth: 'All Chromium browsers are just Chrome reskins.', fact: 'They share an engine, but defaults, telemetry, blocking, sync and update speed differ a lot.' },
   { myth: 'Firefox is slow.', fact: 'Firefox trails Chromium slightly in some JavaScript benchmarks but is fast in everyday use, often lighter on memory.' },
   { myth: 'A VPN makes my browser private.', fact: 'A VPN hides your IP from sites and your network from the VPN’s view, but cookies and fingerprinting still track you.' },
+  { myth: 'A VPN built into my browser protects all the traffic on my device.', fact: 'Browser VPNs such as Firefox’s only cover traffic inside the browser. Other apps use your normal connection, and device-wide cover needs a separate VPN app.' },
   { myth: 'All Chromium browsers are patched as fast as Chrome.', fact: 'They share the engine, but each fork ships fixes on its own schedule. Some trail Chrome by weeks or months.' },
   { myth: 'Open source means secure.', fact: 'Open code can be inspected, but it still needs people reviewing it and a team shipping fixes quickly.' },
   { myth: 'Private mode protects me from malware.', fact: 'It only stops the browser keeping history. A malicious page can still attack a private window.' },

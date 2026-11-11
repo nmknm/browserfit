@@ -415,8 +415,9 @@
       0
     ],
     "mailCalendarRss": [
-      "no",
-      0
+      "partial",
+      3,
+      "Feeds sidebar with search and unread counts (6.7.8)"
     ],
     "chromeWebStore": [
       "no",
@@ -698,8 +699,8 @@
       "documented"
     ],
     "extras": [
-      4,
-      "No VPN/mail/RSS; built-in blocker only",
+      4.5,
+      "Feeds sidebar and built-in blocker; no VPN or mail",
       "documented"
     ],
     "extensions": [

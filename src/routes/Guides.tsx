@@ -38,7 +38,7 @@ const MV2_TIMELINE = [
 
 export function Mv2Tracker() {
   useDocTitle('Ad blockers & Manifest V2');
-  const tiers: Mv2Level[] = ['full', 'partial', 'temporary', 'mv3-only', 'no-extensions', 'none'];
+  const tiers: Mv2Level[] = ['full', 'partial', 'temporary', 'mv3-only', 'limited', 'no-extensions', 'none'];
   const groups = tiers.map((t) => ({ t, list: live().filter((b) => b.keyFacts.mv2.level === t).sort(byScore) })).filter((g) => g.list.length);
   return (
     <div className="container page">

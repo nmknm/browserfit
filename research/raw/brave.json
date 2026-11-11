@@ -139,6 +139,10 @@
     {
       "date": "2026-11",
       "event": "Brave 1.99 (Nov 5-10): Leo asks clarifying questions and fixes a flaw where a compromised chat frame could approve tool use; split-view drag-and-drop restored"
+    },
+    {
+      "date": "2026-11-02",
+      "event": "New York Times and three other US papers sue Brave over alleged scraping for its search index, paywall bypass and ad blocking (allegations, early stage)"
     }
   ],
   "switching": {
@@ -804,8 +808,8 @@
       "documented"
     ],
     "businessTrust": [
-      6.5,
-      "Past affiliate/crypto controversy",
+      5,
+      "NYT and other papers sued over AI scraping and ad blocking (Nov 2026)",
       "editorial"
     ],
     "longevity": [
@@ -814,8 +818,8 @@
       "documented"
     ],
     "ai": [
-      6.5,
-      "Leo opt-in, can be turned off",
+      7,
+      "Leo opt-in with end-to-end encrypted chats; can be turned off",
       "documented"
     ],
     "beginnerFriendly": [
@@ -825,6 +829,11 @@
     ]
   },
   "sources": [
+    {
+      "url": "https://techcrunch.com/2026/11/02/new-york-times-and-other-outlets-sue-web-browser-brave-over-alleged-content-scraping/",
+      "title": "TechCrunch: NYT and other outlets sue Brave",
+      "accessed": "2026-11-11"
+    },
     {
       "url": "https://brave.com/latest/",
       "title": "Brave release notes",
@@ -859,7 +868,8 @@
   "unverified": [
     "Whether 1.98.x (Chromium 156, scheduled Oct 22) has shipped; release notes page showed 1.97.59 as latest",
     "Brave Containers (2026) not independently confirmed in fetched sources",
-    "Netflix 4K and agentic AI browsing status are based on general knowledge, not a fetched 2026 source"
+    "Netflix 4K and agentic AI browsing status are based on general knowledge, not a fetched 2026 source",
+    "Outcome of the Nov 2026 publisher lawsuits; Brave had not commented in the reports read"
   ],
   "confidence": "medium",
   "lastVerified": "2026-11-11"

@@ -173,8 +173,8 @@
       "note": "Built-in manager with Sync & Backup; on Windows you can switch to a Bitwarden or LastPass extension (one active at a time); passkey support not fully verified"
     },
     "mv2": {
-      "level": "no-extensions",
-      "note": "No general extension support; Windows allows only Bitwarden and LastPass password-manager extensions",
+      "level": "limited",
+      "note": "Windows only: Bitwarden and LastPass password-manager extensions (one at a time); nothing on macOS, Android or iOS",
       "date": "2026"
     },
     "ublock": "builtin-equivalent",
@@ -701,8 +701,8 @@
       "documented"
     ],
     "extensions": [
-      0.5,
-      "Only password-manager extensions (Bitwarden, LastPass) on Windows",
+      2,
+      "Limited: password-manager extensions (Bitwarden, LastPass) on Windows only",
       "documented"
     ],
     "sync": [

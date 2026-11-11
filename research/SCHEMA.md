@@ -47,7 +47,7 @@ Write **one JSON file per browser** to `research/raw/<id>.json` (UTF-8, valid JS
             // type: none | local-only | account | e2ee | self-hostable
     "passwordManager": { "level": "full", "passkeys": true, "breachCheck": false, "note": "" },   // level: none | basic | full
     "mv2": { "level": "partial", "note": "Self-hosts uBO, AdGuard, uMatrix, NoScript as MV2", "date": "2026" },
-            // full | partial | temporary | mv3-only | none | no-extensions
+            // full | partial | temporary | mv3-only | none | limited (only a few named extensions, e.g. password managers) | no-extensions
     "ublock": "full",                                                    // full | lite | builtin-equivalent | none
     "mobileExtensions": { "android": "none", "ios": "none" },           // none | own-store | chrome-web-store | firefox-addons | crx-sideload | n/a
     "ai": { "level": "opt-in", "killSwitch": true, "paid": "partial", "note": "Leo" },   // level: none | opt-in | on-by-default | agentic
