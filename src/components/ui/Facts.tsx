@@ -89,7 +89,7 @@ export const MV2_HELP: Record<Mv2Level, string> = {
   temporary: 'MV2 still works, but removal has been announced.',
   'mv3-only': 'Only Manifest V3 extensions; uBlock Origin Lite instead of the full version.',
   none: 'No Manifest V2 support.',
-  'no-extensions': 'Does not support extensions.',
+  'no-extensions': 'No general extension support.',
 };
 const MV2_TONE: Record<Mv2Level, string> = { full: 'positive', partial: 'neutral', temporary: 'warning', 'mv3-only': 'warning', none: 'negative', 'no-extensions': 'off' };
 export function Mv2Badge({ b, small }: { b: BrowserIndex; small?: boolean }) {

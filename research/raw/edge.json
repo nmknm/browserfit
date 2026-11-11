@@ -18,9 +18,9 @@
   "status": "active",
   "statusNote": "Chromium-based since January 2020; legacy EdgeHTML Edge replaced",
   "version": {
-    "current": "156.0.4314.50",
-    "date": "2026-10-26",
-    "upstream": "Chromium 156"
+    "current": "157.0.4341.42",
+    "date": "2026-11-05",
+    "upstream": "Chromium 157"
   },
   "channels": [
     "Stable",
@@ -29,7 +29,7 @@
     "Canary",
     "Extended Stable (enterprise)"
   ],
-  "updateCadence": "Tracks Chromium majors; Edge 155 (Oct 8) and 156 (Oct 22, 2026) suggest a 2-week rhythm matching Chrome; security fixes within days",
+  "updateCadence": "Tracks Chromium majors; Edge 156 (Oct 22) and 157 (Nov 5, 2026) show a 2-week rhythm matching Chrome; security fixes within days",
   "website": "https://www.microsoft.com/edge",
   "tags": [
     "mainstream",
@@ -114,6 +114,10 @@
     {
       "q": "Does Edge for Android support extensions?",
       "a": "Yes. Edge for Android can install extensions from the Edge Add-ons catalog; iOS has none."
+    },
+    {
+      "q": "Is Edge turning off XSLT?",
+      "a": "Yes. Browser-native XSLT is off by default in Edge 157 pre-release channels and in Stable from Edge 159; an enterprise policy can re-enable it temporarily."
     }
   ],
   "timeline": [
@@ -140,6 +144,10 @@
     {
       "date": "2026-10",
       "event": "Edge 156 stable (Oct 22) adds unified site permissions, document autofill and password key icon"
+    },
+    {
+      "date": "2026-11",
+      "event": "Edge 157 (Nov 5): sign in with an Apple account, upgraded Copilot new tab page, fading tabs retired; Nov 16 update removes default trust for eMudhra roots"
     }
   ],
   "switching": {
@@ -334,7 +342,7 @@
     {
       "url": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-relnote-stable-channel",
       "title": "Microsoft Edge release notes for Stable Channel",
-      "accessed": "2026-10-29"
+      "accessed": "2026-11-11"
     },
     {
       "url": "https://en.wikipedia.org/wiki/Microsoft_Edge",
@@ -891,5 +899,5 @@
       "editorial"
     ]
   },
-  "lastVerified": "2026-10-29"
+  "lastVerified": "2026-11-11"
 }

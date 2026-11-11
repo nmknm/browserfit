@@ -15,15 +15,15 @@
   "status": "active",
   "statusNote": "",
   "version": {
-    "current": "15.0.26",
-    "date": "2026-10-21",
-    "upstream": "Firefox ESR 140"
+    "current": "16.0",
+    "date": "2026-11-06",
+    "upstream": "Firefox ESR 153"
   },
   "channels": [
     "Stable",
     "Alpha (16.0a14)"
   ],
-  "updateCadence": "Mirrors Tor Browser stable releases, roughly every 2-4 weeks",
+  "updateCadence": "Mirrors Tor Browser stable releases; 16.0 is the first stable on Firefox ESR 153",
   "website": "https://mullvad.net/en/browser",
   "tags": [
     "privacy",
@@ -100,7 +100,7 @@
     },
     {
       "q": "Is it still on ESR?",
-      "a": "Stable 15.x is on Firefox ESR 140; the 16 alpha moved toward newer Firefox bases."
+      "a": "Yes. Stable 16.0 (Nov 6, 2026) is on Firefox ESR 153; the Alpha channel follows Firefox rapid release."
     }
   ],
   "timeline": [
@@ -119,6 +119,10 @@
     {
       "date": "2026-10-21",
       "event": "15.0.26 CA intermediate update"
+    },
+    {
+      "date": "2026-11-06",
+      "event": "Mullvad Browser 16.0: Firefox ESR 153 base, redesigned Settings, Quad9 default encrypted DNS, Clear Private Session flame button, native Linux ARM64"
     }
   ],
   "switching": {
@@ -708,6 +712,11 @@
   },
   "sources": [
     {
+      "url": "https://mullvad.net/en/blog/mullvad-browser-160",
+      "title": "Mullvad Browser 16.0",
+      "accessed": "2026-11-11"
+    },
+    {
       "url": "https://mullvad.net/en/browser",
       "title": "Mullvad Browser",
       "accessed": "2026-10-29"
@@ -736,8 +745,9 @@
   "unverified": [
     "Default search is DuckDuckGo with Leta optional; not rechecked in 2026",
     "Sources conflict on whether the alpha is on Firefox rapid release or ESR 153",
-    "Vertical tabs/tab groups availability on ESR 140 build"
+    "Vertical tabs/tab groups availability on ESR 140 build",
+    "Minimum OS versions for 16.0 (not listed on the release post)"
   ],
   "confidence": "medium",
-  "lastVerified": "2026-10-29"
+  "lastVerified": "2026-11-11"
 }

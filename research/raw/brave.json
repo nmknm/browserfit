@@ -18,9 +18,9 @@
   "status": "active",
   "statusNote": "",
   "version": {
-    "current": "1.97.59",
-    "date": "2026-10-16",
-    "upstream": "Chromium 155"
+    "current": "1.99.56",
+    "date": "2026-11-10",
+    "upstream": "Chromium 157"
   },
   "channels": [
     "Release",
@@ -135,6 +135,10 @@
     {
       "date": "2026-10",
       "event": "Brave Android extension support work started behind a flag"
+    },
+    {
+      "date": "2026-11",
+      "event": "Brave 1.99 (Nov 5-10): Leo asks clarifying questions and fixes a flaw where a compromised chat frame could approve tool use; split-view drag-and-drop restored"
     }
   ],
   "switching": {
@@ -823,8 +827,8 @@
   "sources": [
     {
       "url": "https://brave.com/latest/",
-      "title": "Brave Release Notes",
-      "accessed": "2026-10-29"
+      "title": "Brave release notes",
+      "accessed": "2026-11-11"
     },
     {
       "url": "https://github.com/brave/brave-browser/wiki/Brave-Release-Schedule",
@@ -858,5 +862,5 @@
     "Netflix 4K and agentic AI browsing status are based on general knowledge, not a fetched 2026 source"
   ],
   "confidence": "medium",
-  "lastVerified": "2026-10-29"
+  "lastVerified": "2026-11-11"
 }

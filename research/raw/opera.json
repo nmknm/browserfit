@@ -17,7 +17,7 @@
   "paidNote": "Opera VPN Pro and agentic Opera Neon are separate paid products",
   "releaseYear": 1995,
   "status": "active",
-  "statusNote": "Opera One branding being refreshed (Opera 140 developer builds, Oct 2026); Opera 139 stable is current",
+  "statusNote": "Opera 139 stable is the latest build confirmed; Opera 140 developer builds start the Opera One rebrand. Passed 100 million monthly desktop users in October 2026",
   "version": {
     "current": "139",
     "date": "2026-10-27",
@@ -135,6 +135,14 @@
     {
       "date": "2026-10",
       "event": "Opera 139 stable (Oct 27) on Chromium 155; Opera 140 developer builds start Opera One rebrand refresh"
+    },
+    {
+      "date": "2026-10",
+      "event": "Opera WebAI preview (Oct 27) runs local AI models in the browser; Sept 24 free VPN can auto-protect public Wi-Fi"
+    },
+    {
+      "date": "2026-11",
+      "event": "Opera says its PC browsers passed 100 million monthly users in October 2026 (16% year on year)"
     }
   ],
   "switching": {
@@ -316,6 +324,16 @@
   },
   "sources": [
     {
+      "url": "https://blogs.opera.com/news/",
+      "title": "Opera news blog",
+      "accessed": "2026-11-11"
+    },
+    {
+      "url": "https://piunikaweb.com/2026/11/09/opera-desktop-100-million-users-milestone/",
+      "title": "PiunikaWeb: Opera 100 million desktop users",
+      "accessed": "2026-11-11"
+    },
+    {
       "url": "https://blogs.opera.com/desktop/",
       "title": "Opera Desktop Team blog",
       "accessed": "2026-10-29"
@@ -347,7 +365,9 @@
     "Vertical tab bar availability in Opera One",
     "Password breach monitoring",
     "Opera 138 vs 139 Chromium versions (blog lists 139 on Chromium 155.0.8059.85 only)",
-    "Wikipedia infobox build number 139.0.6053.15"
+    "Wikipedia infobox build number 139.0.6053.15",
+    "Opera stable version after 139 (newer builds could not be confirmed from Opera’s own pages)",
+    "Whether the auto-VPN needs to be switched on in settings (reported, not confirmed on Opera’s page)"
   ],
   "confidence": "medium",
   "features": {
@@ -376,7 +396,7 @@
     "builtinVpn": [
       "yes",
       8,
-      "Free browser proxy VPN, desktop"
+      "Free browser proxy VPN; can auto-enable on public Wi-Fi (Sept 2026); desktop"
     ],
     "cookieIsolation": [
       "partial",
@@ -855,5 +875,5 @@
       "editorial"
     ]
   },
-  "lastVerified": "2026-10-29"
+  "lastVerified": "2026-11-11"
 }

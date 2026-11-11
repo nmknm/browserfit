@@ -16,11 +16,11 @@
   "paidNote": "iCloud+ needed for Private Relay",
   "releaseYear": 2003,
   "status": "active",
-  "statusNote": "Safari 27 shipped stable on Sept 14, 2026; Safari 26.x remains on older macOS releases",
+  "statusNote": "Safari 27 shipped stable on Sept 14, 2026; Safari 27.1 followed on Oct 23, 2026; Safari 26.x remains on older macOS releases",
   "version": {
-    "current": "27.x (27.0 stable 2026-09-14)",
-    "date": "2026-09-14",
-    "upstream": "WebKit (Safari 27.0 build 20625.1.29; third-party tracker lists 27.2 as of Oct 26, unconfirmed)"
+    "current": "27.1",
+    "date": "2026-10-23",
+    "upstream": "WebKit (Safari 27.1, released for iOS 27.1)"
   },
   "channels": [
     "Stable",
@@ -134,6 +134,10 @@
     {
       "date": "2026-09",
       "event": "WebKit blog details Safari 27 developer features including a Safari MCP server for AI agents"
+    },
+    {
+      "date": "2026-10",
+      "event": "Safari 27.1 (Oct 23) with iOS 27.1 adds foldable-device PDF and Device Posture and Viewport Segments APIs behind flags"
     }
   ],
   "switching": {
@@ -262,6 +266,11 @@
   },
   "sources": [
     {
+      "url": "https://developer.apple.com/documentation/safari-release-notes/safari-27_1-release-notes",
+      "title": "Safari 27.1 Release Notes",
+      "accessed": "2026-11-11"
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Safari_(web_browser)",
       "title": "Safari (web browser) - Wikipedia",
       "accessed": "2026-10-29"
@@ -298,11 +307,12 @@
     }
   ],
   "unverified": [
-    "Whether Safari 27.1/27.2 are final (Apple Wiki lists 27.2 on Oct 26; not confirmed on Apple pages)",
     "Advanced Fingerprinting Protection behaviour in Safari 27 (default-on across all browsing since Safari 26 is from prior knowledge, not re-fetched this session)",
     "iOS 27 supported-iPhone list and Safari minimum on iOS",
     "iCloud encryption category details for bookmarks vs history",
-    "Task text said \"27 beta\"; research shows 27 is already stable"
+    "Task text said \"27 beta\"; research shows 27 is already stable",
+    "Whether the 27.1 update has shipped for macOS (the Apple note says it is available for iOS 27.1)",
+    "Third-party trackers list a Safari 27.2; Apple’s pages show only 27.1"
   ],
   "confidence": "medium",
   "features": {
@@ -814,5 +824,5 @@
       "editorial"
     ]
   },
-  "lastVerified": "2026-10-29"
+  "lastVerified": "2026-11-11"
 }

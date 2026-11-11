@@ -19,6 +19,15 @@ const FEATURE_IDS = [...taxonomy.matchAll(/^\s*f\('([a-zA-Z0-9]+)'/gm)].map((m) 
 const SUPPORT_CODES = ['no', 'partial', 'yes', 'extension', 'paid'];
 const OS = ['windows', 'macos', 'linux', 'android', 'ios', 'chromeos'];
 const ENGINES = ['blink', 'gecko', 'webkit', 'libweb', 'goanna', 'servo', 'netsurf', 'dillo', 'text', 'multi', 'trident-legacy', 'edgehtml-legacy'];
+// Research files sometimes annotate an engine ("blink (WebView2)"); keep only the engine id so the app can look it up.
+const engId = (v) => {
+  const t = String(v ?? '').trim().split(/[\s(]/)[0];
+  return ENGINES.includes(t) ? t : undefined;
+};
+const cleanEngineByOs = (m) => {
+  const out = Object.fromEntries(Object.entries(m ?? {}).map(([o, v]) => [o, engId(v)]).filter(([, v]) => v));
+  return Object.keys(out).length ? out : undefined;
+};
 const STATUSES = ['active', 'beta', 'alpha', 'early-access', 'maintenance', 'sunsetting', 'discontinued'];
 const STORES = ['google-play', 'f-droid', 'izzy', 'github', 'accrescent', 'preinstalled', 'apk', 'app-store', 'mac-app-store', 'microsoft-store', 'winget', 'homebrew', 'flathub', 'snap', 'aur', 'deb', 'rpm', 'official-installer', 'portable'];
 
@@ -159,7 +168,7 @@ for (const file of files.sort()) {
       notes: arr(p.notes).map(String).slice(0, 6),
       highlights: arr(p.highlights).map(String).slice(0, 6),
       ...(Object.keys(scoreDelta).length ? { scoreDelta } : {}),
-      ...(r.keyFacts?.engineByOs?.[os] && ENGINES.includes(r.keyFacts.engineByOs[os]) ? { engine: r.keyFacts.engineByOs[os] } : {}),
+      ...(engId(r.keyFacts?.engineByOs?.[os]) ? { engine: engId(r.keyFacts.engineByOs[os]) } : {}),
     };
     const unknownStores = arr(p.stores).filter((s) => !STORES.includes(s));
     if (unknownStores.length) warn.push(`${id}/${os}: unknown stores ${unknownStores.join(',')}`);
@@ -231,7 +240,7 @@ for (const file of files.sort()) {
     featureNotes,
     sources: arr(r.sources).filter((s) => s && s.url),
     unverified: arr(r.unverified),
-    engineByOs: kf.engineByOs ?? undefined,
+    engineByOs: cleanEngineByOs(kf.engineByOs),
     security: sec.detail,
   };
   fs.writeFileSync(path.join(detailDir, `${id}.json`), JSON.stringify(detail));

@@ -16,11 +16,11 @@
   "paidNote": "Free browser; optional paid Mozilla VPN and other subscriptions",
   "releaseYear": 2002,
   "status": "active",
-  "statusNote": "Release cadence moved to every 2 weeks starting with Firefox 155 (Sept 1, 2026)",
+  "statusNote": "Release cadence moved to every 2 weeks starting with Firefox 155 (Sept 1, 2026). Built-in VPN data cap lifted Nov 10, 2026 to Jan 31, 2027",
   "version": {
-    "current": "159.0",
-    "date": "2026-10-27",
-    "upstream": "Gecko (ESR 153.6.0esr and ESR 115.44.0esr also supported)"
+    "current": "160.0",
+    "date": "2026-11-10",
+    "upstream": "Gecko (ESR 153.7.0esr and ESR 115 (legacy OS) also supported)"
   },
   "channels": [
     "Release",
@@ -31,7 +31,7 @@
     "Nightly",
     "Firefox Enterprise (new in 158)"
   ],
-  "updateCadence": "Every 2 weeks since Firefox 155 (Sept 1, 2026; experiment), previously every 4 weeks; ESR ~yearly major",
+  "updateCadence": "Every 2 weeks since Firefox 155 (Sept 1, 2026), previously every 4 weeks; Firefox 161 is next on that cadence (Nov 24, 2026); ESR ~yearly major",
   "website": "https://www.firefox.com",
   "tags": [
     "mainstream",
@@ -104,12 +104,12 @@
     "Full MV2/uBlock Origin support",
     "AI controls kill switch",
     "Vertical tabs, tab groups and Split View",
-    "Free built-in browser VPN (50 GB/mo, rolling out)"
+    "Free built-in browser VPN (50 GB/mo, unlimited Nov 10, 2026 to Jan 31, 2027)"
   ],
   "faq": [
     {
-      "q": "Is Firefox 158 the latest version?",
-      "a": "No. Firefox 159.0 shipped on Oct 27, 2026 (158.0.1 was Oct 20). With the new 2-week cadence Firefox 160 is due Nov 10, 2026."
+      "q": "Is Firefox 159 the latest version?",
+      "a": "No. Firefox 160.0 shipped on Nov 10, 2026 and adds Mini Window and Picture-in-Picture speed control. On the 2-week cadence Firefox 161 is due Nov 24, 2026."
     },
     {
       "q": "Can I turn off all AI in Firefox?",
@@ -118,6 +118,10 @@
     {
       "q": "Does Firefox still support uBlock Origin?",
       "a": "Yes. Firefox supports MV2 and MV3 and Mozilla has said it will keep MV2 support; the uBlock Origin project recommends Firefox."
+    },
+    {
+      "q": "Is the built-in Firefox VPN really unlimited?",
+      "a": "For a limited time: Mozilla lifted the usual 50 GB/month cap from Nov 10, 2026 through Jan 31, 2027 for signed-in Mozilla accounts on desktop and Android (iOS is coming). It only covers traffic inside Firefox, and Mozilla has not said what happens after January."
     }
   ],
   "timeline": [
@@ -144,6 +148,10 @@
     {
       "date": "2026-10",
       "event": "Firefox 159 (Oct 27) extends Smart Window with page monitoring and form drafting; Firefox Enterprise edition debuts with 158"
+    },
+    {
+      "date": "2026-11",
+      "event": "Firefox 160 (Nov 10) adds Mini Window and Picture-in-Picture speed control; the free VPN data cap is lifted until Jan 31, 2027"
     }
   ],
   "switching": {
@@ -206,7 +214,7 @@
       "note": "AI controls (since 148); Smart Window beta is opt-in; local translation; cloud models (Gemini, Qwen, gpt-oss, Mistral) in Smart Window beta"
     },
     "privacy": {
-      "defaults": "Enhanced Tracking Protection Standard, Total Cookie Protection, HTTPS-first in private windows, fingerprinting protection in Strict/Private",
+      "defaults": "Enhanced Tracking Protection Standard, Total Cookie Protection, HTTPS-first in private windows, fingerprinting protection in Strict/Private; can block sites that repeatedly ask to handle mailto: links (160)",
       "telemetry": "Technical and interaction data on by default, opt-out in settings; privacy policy published",
       "jurisdiction": "US"
     }
@@ -215,9 +223,9 @@
     "defaultSearch": "Google (region dependent); easily changed",
     "telemetry": "Opt-out technical/interaction data; Normandy/studies toggle",
     "drm": "Widevine CDM (opt-in download)",
-    "codecs": "H.264, VP9, AV1, HEVC (hardware where available), JPEG XL image support since 158",
+    "codecs": "H.264, VP9, AV1, HEVC (hardware where available), JPEG XL images (158), Matroska with FLAC/MP3/PCM audio (160)",
     "sandbox": "Multi-process with Fission site isolation and Rust components",
-    "patchSpeed": "Security fixes with each 2-week release plus out-of-band point releases (e.g. 158.0.1 on Oct 20)",
+    "patchSpeed": "Security fixes with each 2-week release plus out-of-band point releases (e.g. 158.0.1 on Oct 20, 159.0.1 early Nov)",
     "languages": "90+ locales"
   },
   "platforms": {
@@ -239,7 +247,7 @@
         "ESR 153 is the current ESR"
       ],
       "highlights": [
-        "Full feature set including Smart Window beta and VPN"
+        "Full feature set including Smart Window beta, VPN and Mini Window"
       ],
       "scoreDelta": {}
     },
@@ -256,7 +264,8 @@
       ],
       "notes": [
         "macOS 10.12-10.14 remain on ESR 115 (to March 2027 per Wikipedia)",
-        "Native share picker in 159"
+        "Native share picker in 159",
+        "WebGL runs on Apple Metal in 160"
       ],
       "highlights": [
         "Smart Window beta available"
@@ -342,6 +351,21 @@
   },
   "sources": [
     {
+      "url": "https://www.firefox.com/en-US/firefox/160.0/releasenotes/",
+      "title": "Firefox 160.0 release notes",
+      "accessed": "2026-11-11"
+    },
+    {
+      "url": "https://www.ghacks.net/2026/11/10/firefoxs-free-built-in-vpn-gets-unlimited-data-from-november-10-through-january-31-2027/",
+      "title": "gHacks: Firefox free VPN unlimited data",
+      "accessed": "2026-11-11"
+    },
+    {
+      "url": "https://blog.mozilla.org/en/firefox/built-in-vpn-unlimited-data/",
+      "title": "Mozilla blog: built-in VPN gets unlimited data",
+      "accessed": "2026-11-11"
+    },
+    {
       "url": "https://www.firefox.com/en-US/firefox/notes/",
       "title": "Firefox 159.0 release notes",
       "accessed": "2026-10-29"
@@ -386,7 +410,9 @@
     "Windows ARM64 and Linux ARM64 official installer availability details",
     "Whether Firefox passkeys are stored in its own manager (assumed OS/platform authenticators)",
     "Desktop PWA/Taskbar Tabs support level",
-    "Free VPN availability outside US/UK/DE/FR",
+    "Which countries get the free VPN (Mozilla points to a regional availability page)",
+    "Whether the 50 GB monthly cap returns after Jan 31, 2027 (Mozilla has not said)",
+    "Firefox 160 release notes for Android and iOS (only desktop notes were read)",
     "macOS 10.15 minimum from the system-requirements page may change with the 2-week cadence"
   ],
   "confidence": "high",
@@ -418,7 +444,7 @@
     "builtinVpn": [
       "yes",
       6,
-      "Free browser VPN 50 GB/mo, Mozilla account, rolling out"
+      "Free browser VPN: 50 GB/mo normally, unlimited Nov 10 2026 to Jan 31 2027; Mozilla account"
     ],
     "cookieIsolation": [
       "yes",
@@ -524,7 +550,7 @@
     "pip": [
       "yes",
       9,
-      "Video PiP pioneer"
+      "Video PiP pioneer; 0.25x to 2x speed control and early Mini Window in 160"
     ],
     "screenshots": [
       "yes",
@@ -847,7 +873,7 @@
     ],
     "extras": [
       5,
-      "Free VPN and Smart Window beta",
+      "Free VPN (unlimited until Jan 31, 2027) and Smart Window beta",
       "documented"
     ],
     "extensions": [
@@ -911,5 +937,5 @@
       "editorial"
     ]
   },
-  "lastVerified": "2026-10-29"
+  "lastVerified": "2026-11-11"
 }

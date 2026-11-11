@@ -18,9 +18,9 @@
   "status": "active",
   "statusNote": "",
   "version": {
-    "current": "156.0.8078.74",
-    "date": "2026-10-27",
-    "upstream": "Chromium 156"
+    "current": "157.0.8103.51",
+    "date": "2026-11-09",
+    "upstream": "Chromium 157"
   },
   "channels": [
     "Stable",
@@ -141,6 +141,10 @@
     {
       "date": "2026-09",
       "event": "Chrome 153 moves stable releases to a 2-week cycle; Chrome 154 makes \"Always use secure connections\" default"
+    },
+    {
+      "date": "2026-11",
+      "event": "Chrome 157 (Nov 3) fixes 213 security issues, 7 of them critical; enhanced autofill rolls out; Chrome 158 (due in two weeks) removes XSLT"
     }
   ],
   "switching": {
@@ -354,6 +358,16 @@
   },
   "sources": [
     {
+      "url": "https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Windows&num=3",
+      "title": "Chromium Dash: stable releases",
+      "accessed": "2026-11-11"
+    },
+    {
+      "url": "https://piunikaweb.com/2026/11/04/google-chrome-157-stable-security-fixes-update/",
+      "title": "PiunikaWeb: Chrome 157 stable security fixes",
+      "accessed": "2026-11-11"
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Google_Chrome",
       "title": "Google Chrome - Wikipedia",
       "accessed": "2026-10-29"
@@ -399,7 +413,8 @@
     "Exact Chrome for Linux ARM64 availability",
     "Chrome 154 default-HTTPS rollout is staged; one source says reached stable 2026-10-01, not confirmed against official notes",
     "Memory/CPU/battery scores are editorial anchors, not new measurements",
-    "Windows/macOS minimum from Wikipedia infobox, not from Google support page"
+    "Windows/macOS minimum from Wikipedia infobox, not from Google support page",
+    "Chrome 157 feature list beyond security fixes and autofill (official release notes page not retrieved)"
   ],
   "confidence": "high",
   "features": {
@@ -924,5 +939,5 @@
       "editorial"
     ]
   },
-  "lastVerified": "2026-10-29"
+  "lastVerified": "2026-11-11"
 }

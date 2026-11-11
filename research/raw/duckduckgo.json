@@ -36,14 +36,14 @@
     "ad-blocking"
   ],
   "pitch": "Simple, privacy-first browser with Fire Button, tracker blocking and optional Duck.ai.",
-  "summary": "A lightweight privacy browser built on each OS's web engine: tracker blocking, Fire Button, Duck Player and YouTube ad blocking, Duck.ai on demand (one-click off). No extensions. No Linux version.",
+  "summary": "A lightweight privacy browser built on each OS’s web engine: tracker blocking, Fire Button, Duck Player and YouTube ad blocking, Duck.ai on demand (one-click off). No general extensions; Windows adds Bitwarden and LastPass. No Linux version.",
   "bestFor": [
     "Beginners wanting privacy with no setup",
     "iPhone and Android users",
     "People who want a simple Duck.ai-integrated browser"
   ],
   "notFor": [
-    "Extension users",
+    "Extension users (beyond Bitwarden or LastPass on Windows)",
     "People needing deep customisation or vertical tabs",
     "Linux users (no official build)"
   ],
@@ -67,12 +67,16 @@
     {
       "title": "Encrypted sync",
       "detail": "Sync & Backup syncs bookmarks and passwords end-to-end encrypted without email."
+    },
+    {
+      "title": "Bring your own password manager (Windows)",
+      "detail": "Settings > Password Manager Extensions installs Bitwarden or LastPass (one active at a time) in place of the built-in manager."
     }
   ],
   "cons": [
     {
-      "title": "No extensions",
-      "detail": "No extension support on any platform."
+      "title": "Almost no extensions",
+      "detail": "Only Bitwarden and LastPass password-manager extensions on Windows; nothing on macOS, Android or iOS."
     },
     {
       "title": "Limited settings",
@@ -97,11 +101,11 @@
   "faq": [
     {
       "q": "Is there a DuckDuckGo browser for Linux?",
-      "a": "No official Linux browser as of Oct 2026; DDG offers extensions for Firefox/Chromium-based browsers instead."
+      "a": "No official Linux browser as of Nov 2026; DDG offers extensions for Firefox/Chromium-based browsers instead."
     },
     {
       "q": "Does it support extensions?",
-      "a": "No extensions on desktop or mobile."
+      "a": "Not in general. On Windows it supports Bitwarden and LastPass as password-manager extensions (one at a time, built-in autofill turns off); macOS and mobile have none."
     },
     {
       "q": "Can I turn AI off?",
@@ -124,6 +128,10 @@
     {
       "date": "2026-Q3",
       "event": "YouTube ad blocking on by default; Windows/macOS Duck.ai shortcuts and AI shutoff"
+    },
+    {
+      "date": "2026-11",
+      "event": "Windows browser: DuckDuckGo’s help pages document Bitwarden and LastPass password-manager extensions (Settings > Password Manager Extensions)"
     }
   ],
   "switching": {
@@ -162,11 +170,11 @@
       "level": "basic",
       "passkeys": true,
       "breachCheck": false,
-      "note": "Built-in manager with Sync & Backup; passkey support not fully verified"
+      "note": "Built-in manager with Sync & Backup; on Windows you can switch to a Bitwarden or LastPass extension (one active at a time); passkey support not fully verified"
     },
     "mv2": {
       "level": "no-extensions",
-      "note": "No extension support",
+      "note": "No general extension support; Windows allows only Bitwarden and LastPass password-manager extensions",
       "date": "2026"
     },
     "ublock": "builtin-equivalent",
@@ -209,7 +217,8 @@
       ],
       "notes": [
         "WebView2 engine",
-        "YouTube ad blocking and Duck.ai shortcut"
+        "YouTube ad blocking and Duck.ai shortcut",
+        "Bitwarden and LastPass password-manager extensions; more appear first in the Windows Preview build"
       ],
       "highlights": [],
       "scoreDelta": {}
@@ -454,7 +463,8 @@
     ],
     "passwordManager": [
       "yes",
-      6
+      7,
+      "Built-in manager; Windows also supports Bitwarden or LastPass extensions"
     ],
     "passkeys": [
       "partial",
@@ -691,8 +701,8 @@
       "documented"
     ],
     "extensions": [
-      0,
-      "No extensions",
+      0.5,
+      "Only password-manager extensions (Bitwarden, LastPass) on Windows",
       "documented"
     ],
     "sync": [
@@ -701,9 +711,9 @@
       "documented"
     ],
     "passwords": [
-      6.5,
-      "Built-in sync manager",
-      "editorial"
+      7,
+      "Built-in sync manager; Windows can use Bitwarden or LastPass",
+      "documented"
     ],
     "mobileApps": [
       8.5,
@@ -753,6 +763,11 @@
   },
   "sources": [
     {
+      "url": "https://duckduckgo.com/duckduckgo-help-pages/passwords-autofill/adding-third-party-extensions",
+      "title": "DuckDuckGo Help: Adding third-party password manager extensions",
+      "accessed": "2026-11-11"
+    },
+    {
       "url": "https://duckduckgo.com/updates",
       "title": "What's New in DuckDuckGo",
       "accessed": "2026-10-29"
@@ -777,8 +792,11 @@
     "Version 5.300.0 comes from TechSpot and may refer to the Android build; desktop uses a different scheme",
     "Passkey, Widevine/Netflix status per platform not confirmed",
     "Tab groups / pinned tabs availability on Windows and macOS",
-    "Open-source status of Windows build"
+    "Open-source status of Windows build",
+    "Password-manager extension support is documented for Windows only; no macOS, Android or iOS equivalent found",
+    "Rollout date of the extension support (the help page is undated)",
+    "Which extension store the “Add to DuckDuckGo” button uses"
   ],
   "confidence": "medium",
-  "lastVerified": "2026-10-29"
+  "lastVerified": "2026-11-11"
 }

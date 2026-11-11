@@ -17,15 +17,15 @@
   "status": "active",
   "statusNote": "",
   "version": {
-    "current": "8.2 (minor update 14)",
-    "date": "2026-10-29",
-    "upstream": "Chromium 152 ESR with security backports from Chromium 156"
+    "current": "8.3",
+    "date": "2026-11-06",
+    "upstream": "Chromium (8.3 snapshots track Chromium 156; exact base not verified)"
   },
   "channels": [
     "Stable",
     "Snapshot"
   ],
-  "updateCadence": "Major every ~2-4 months, frequent minor security updates; snapshot 4190.x already on Chromium 156 for 8.3",
+  "updateCadence": "Major every ~2-4 months (8.2 Sept 3, 8.3 Nov 6), frequent minor security updates",
   "website": "https://vivaldi.com",
   "tags": [
     "power-user",
@@ -106,6 +106,10 @@
     {
       "q": "Can I install extensions on Vivaldi for Android?",
       "a": "Yes, since Vivaldi 8.2 (Sept 2026) you can add Chrome Web Store extensions; only MV3 extensions work."
+    },
+    {
+      "q": "What is new in Vivaldi 8.3?",
+      "a": "A rebuilt ad and tracker blocker with per-site control on desktop, Android and iOS, a compact pinned-tab grid in vertical tabs, and a Copy Sanitized Link option on Android."
     }
   ],
   "timeline": [
@@ -132,6 +136,10 @@
     {
       "date": "2026-10-29",
       "event": "Minor update 14 backports Chromium 156 security fixes"
+    },
+    {
+      "date": "2026-11-06",
+      "event": "Vivaldi 8.3: rebuilt ad and tracker blocker on desktop, Android and iOS; compact grid for pinned vertical tabs"
     }
   ],
   "switching": {
@@ -809,6 +817,11 @@
   },
   "sources": [
     {
+      "url": "https://alternativeto.net/news/2026/11/vivaldi-8-3-brings-a-more-powerful-ad-and-tracker-blocker-and-more-polished-vertical-tabs/",
+      "title": "AlternativeTo: Vivaldi 8.3",
+      "accessed": "2026-11-11"
+    },
+    {
       "url": "https://www.ghacks.net/2026/05/21/vivaldi-8-0-launches-with-unified-design-and-no-ai-features-free-for-windows-macos-and-linux/",
       "title": "gHacks: Vivaldi 8.0 launches with Unified design and no AI",
       "accessed": "2026-10-29"
@@ -842,8 +855,9 @@
   "unverified": [
     "Exact current stable build number (blog cache showed 8.2 build 4133.94 before minor update 14)",
     "Linux Snap/Flathub store availability and arm32 support not re-checked",
-    "Per-feature ratings are editorial"
+    "Per-feature ratings are editorial",
+    "Chromium base of Vivaldi 8.3 and whether the 8.3 blocker adds new protection levels (only one secondary source read)"
   ],
   "confidence": "high",
-  "lastVerified": "2026-10-29"
+  "lastVerified": "2026-11-11"
 }

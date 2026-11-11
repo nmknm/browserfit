@@ -15,11 +15,11 @@
   "price": "free",
   "releaseYear": 2024,
   "status": "beta",
-  "statusNote": "Versions carry a \"b\" suffix (1.23.x b); still labelled beta",
+  "statusNote": "Versions carry a \"b\" suffix (1.24.x b); still labelled beta",
   "version": {
-    "current": "1.23.4b",
-    "date": "2026-10",
-    "upstream": "Firefox 158"
+    "current": "1.24.1b",
+    "date": "2026-11-06",
+    "upstream": "Firefox 159.0.1"
   },
   "channels": [
     "Release (b)",
@@ -127,6 +127,10 @@
     {
       "date": "2026-10",
       "event": "1.23.4b listed as latest release"
+    },
+    {
+      "date": "2026-11-06",
+      "event": "1.24.1b: Firefox 159.0.1 security update, grain options in the theme picker, passkey sign-in fix"
     }
   ],
   "switching": {
@@ -750,6 +754,11 @@
   },
   "sources": [
     {
+      "url": "https://github.com/zen-browser/desktop/releases",
+      "title": "Zen Browser releases",
+      "accessed": "2026-11-11"
+    },
+    {
       "url": "https://github.com/zen-browser/desktop/releases/tag/1.23b",
       "title": "GitHub: Zen Browser 1.23b release",
       "accessed": "2026-10-29"
@@ -782,5 +791,5 @@
     "Widevine status: FAQ is old; a 2026 article repeats that no license is granted"
   ],
   "confidence": "medium",
-  "lastVerified": "2026-10-29"
+  "lastVerified": "2026-11-11"
 }

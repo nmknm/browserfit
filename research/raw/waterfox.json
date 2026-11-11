@@ -17,8 +17,8 @@
   "status": "active",
   "statusNote": "",
   "version": {
-    "current": "6.7.7",
-    "date": "2026-10-27",
+    "current": "6.7.8",
+    "date": "2026-11-07",
     "upstream": "Firefox ESR 153"
   },
   "channels": [
@@ -127,6 +127,10 @@
     {
       "date": "2026-10-27",
       "event": "Waterfox 6.7.7 released"
+    },
+    {
+      "date": "2026-11-07",
+      "event": "6.7.8: experimental iCloud Passwords support (macOS 14+ and Windows), Feeds sidebar, signature check before browser updates"
     }
   ],
   "switching": {
@@ -164,7 +168,7 @@
       "level": "full",
       "passkeys": true,
       "breachCheck": false,
-      "note": "Firefox password manager; passkeys on macOS noted in changelog"
+      "note": "Firefox password manager; experimental iCloud Passwords support on macOS 14+ and Windows (6.7.8); passkeys on macOS noted in changelog"
     },
     "mv2": {
       "level": "full",
@@ -761,6 +765,11 @@
   },
   "sources": [
     {
+      "url": "https://github.com/BrowserWorks/Waterfox/releases",
+      "title": "Waterfox releases",
+      "accessed": "2026-11-11"
+    },
+    {
       "url": "https://www.waterfox.com/releases/",
       "title": "Waterfox changelog (6.7.7, Oct 27 2026)",
       "accessed": "2026-10-29"
@@ -798,5 +807,5 @@
     "Whether desktop Sync is default Mozilla sync"
   ],
   "confidence": "medium",
-  "lastVerified": "2026-10-29"
+  "lastVerified": "2026-11-11"
 }

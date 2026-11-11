@@ -49,12 +49,18 @@ function deriveLag(r, engines) {
   if (ENGINE_OWNERS.has(r.id)) return { lag: 'upstream', note: 'Ships the engine’s own security fixes first' };
   if (OWN_ENGINES.has(r.engine)) return { lag: 'own', note: 'Maintains its own engine' };
   if (/backport/i.test(up)) return { lag: 'days', note: `Backports upstream security fixes (${up})` };
-  const gapLag = (gap) => (gap <= 1 ? 'days' : gap <= 4 ? 'weeks' : 'months');
+  // Thresholds are in elapsed time, not release counts: one major behind on the old 28-day cycle is "days",
+  // up to 4 majors (about 16 weeks) is "weeks". Chrome and Firefox now ship every 14 days (engines.json
+  // cadenceDays), so the same time limits allow twice as many majors.
+  const gapLag = (gap, cadenceDays = 28) => {
+    const d = gap * cadenceDays;
+    return d <= 28 ? 'days' : d <= 112 ? 'weeks' : 'months';
+  };
   const cr = up.match(/(?:chromium|chrome)\s*(\d{2,3})/i);
   if (cr && engines?.chromium?.major) {
     const n = Number(cr[1]);
     const gap = Math.max(0, engines.chromium.major - n);
-    return { lag: gapLag(gap), note: `Chromium ${n} vs latest ${engines.chromium.major}` };
+    return { lag: gapLag(gap, engines.chromium.cadenceDays), note: `Chromium ${n} vs latest ${engines.chromium.major}` };
   }
   const ff = up.match(/firefox(\s+esr)?\s*(\d{2,3})/i);
   if (ff && engines?.firefox?.major) {
@@ -64,7 +70,7 @@ function deriveLag(r, engines) {
       return { lag: ok ? 'days' : 'months', note: `Firefox ESR ${n}${ok ? ' (a supported ESR line)' : ' (not a supported ESR line)'}` };
     }
     const gap = Math.max(0, engines.firefox.major - n);
-    return { lag: gapLag(gap), note: `Firefox ${n} vs latest ${engines.firefox.major}` };
+    return { lag: gapLag(gap, engines.firefox.cadenceDays), note: `Firefox ${n} vs latest ${engines.firefox.major}` };
   }
   return { lag: 'unknown' };
 }

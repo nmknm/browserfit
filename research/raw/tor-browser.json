@@ -17,15 +17,15 @@
   "status": "active",
   "statusNote": "",
   "version": {
-    "current": "15.0.26",
-    "date": "2026-10-21",
-    "upstream": "Firefox ESR 140"
+    "current": "16.0.2",
+    "date": "2026-11-10",
+    "upstream": "Firefox ESR 153"
   },
   "channels": [
     "Stable",
     "Alpha (16.0a14 on ESR 153)"
   ],
-  "updateCadence": "Follows Firefox ESR security releases, roughly every 2-4 weeks; 15.0.26 was an emergency CA fix",
+  "updateCadence": "Follows Firefox ESR security releases, roughly every 2-4 weeks; 16.0 is the first stable on ESR 153 (Oct 29, 2026)",
   "website": "https://www.torproject.org/download/",
   "tags": [
     "privacy",
@@ -107,7 +107,7 @@
     },
     {
       "q": "Is it based on Firefox?",
-      "a": "Yes, Firefox ESR 140 in the stable 15.0 line; the 16 alpha moves to ESR 153."
+      "a": "Yes. Tor Browser 16.0 (Oct 29, 2026) is the first stable release on Firefox ESR 153; the 15.x line was on ESR 140."
     }
   ],
   "timeline": [
@@ -130,6 +130,14 @@
     {
       "date": "2026-10-21",
       "event": "15.0.26 emergency release blocking compromised eMudhra CA intermediates"
+    },
+    {
+      "date": "2026-10-29",
+      "event": "Tor Browser 16.0: first stable on Firefox ESR 153, redesigned Settings, opt-in generic window titles, native Linux ARM64; drops 32-bit Linux and Android x86"
+    },
+    {
+      "date": "2026-11-10",
+      "event": "Tor Browser 16.0.1 and 16.0.2 (Android) point releases"
     }
   ],
   "switching": {
@@ -242,7 +250,7 @@
     },
     "android": {
       "status": "active",
-      "minOs": "Android 5.0+",
+      "minOs": "Android 8.0",
       "arch": [
         "arm64",
         "arm",
@@ -754,6 +762,16 @@
   },
   "sources": [
     {
+      "url": "https://blog.torproject.org/",
+      "title": "Tor Project blog",
+      "accessed": "2026-11-11"
+    },
+    {
+      "url": "https://blog.torproject.org/new-release-tor-browser-160/",
+      "title": "New Release: Tor Browser 16.0",
+      "accessed": "2026-11-11"
+    },
+    {
       "url": "https://blog.torproject.org/new-release-tor-browser-15026/",
       "title": "New Release: Tor Browser 15.0.26",
       "accessed": "2026-10-29"
@@ -786,8 +804,10 @@
   ],
   "unverified": [
     "Whether Tor Browser 15.0 build exposes vertical tabs/tab groups from ESR 140",
-    "Exact Android minOs for current 15.0.26"
+    "Exact Android minOs for current 15.0.26",
+    "Android 8.0 minimum was announced with the 15.0 release; the 16.0 post does not restate it",
+    "Desktop version number after 16.0 (the blog listing names 16.0.1 and 16.0.2 for Nov 10; only 16.0.2 is Android-only)"
   ],
   "confidence": "high",
-  "lastVerified": "2026-10-29"
+  "lastVerified": "2026-11-11"
 }

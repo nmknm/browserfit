@@ -38,7 +38,7 @@ Per-OS truth and explained scores. The same browser is rated per platform (for e
 ## Operating Context
 
 - Visitors switch browsers rarely but research intensely. They compare 2–6 candidates, check dealbreakers (sync, password manager, MV2/uBlock Origin, Google Play availability, engine) and share results by link.
-- Data was researched in October 2026 with live web sources. Browser facts change quickly (shutdowns, MV2 removal, AI rollouts), so freshness and confidence are shown to the visitor.
+- Data was researched in October 2026 with live web sources and refreshed on Nov 11, 2026 for the most active browsers. Browser facts change quickly (shutdowns, MV2 removal, AI rollouts), so freshness and confidence are shown to the visitor.
 
 ## Capabilities and Constraints
 
@@ -55,7 +55,7 @@ Per-OS truth and explained scores. The same browser is rated per platform (for e
 
 ## Evidence on Hand
 
-- Web research from October 2026 (sources stored per browser in `src/data/browsers/*`).
+- Web research from October and November 2026 (sources stored per browser in `src/data/browsers/*`).
 - None of the following exist, and none may be fabricated: user counts, testimonials, reviews, market-share figures beyond cited sources, or benchmark numbers without a source.
 
 ## Product Principles

@@ -495,7 +495,11 @@ export function ExtensionChecker() {
       if (e.needs === 'mv2') return mv2 === 'full' || m === 'firefox-addons' ? 'yes' : 'no';
       return m === 'own-store' ? 'partial' : 'yes';
     }
-    if (mv2 === 'no-extensions') return 'no';
+    if (mv2 === 'no-extensions') {
+      // DuckDuckGo for Windows runs Bitwarden (and LastPass) as password-manager extensions; nothing else.
+      if (b.id === 'duckduckgo' && e.id === 'bitwarden') return os === 'windows' ? 'yes' : os === null ? 'partial' : 'no';
+      return 'no';
+    }
     if (e.needs === 'mv2') {
       if (e.id === 'ubo' && (b.keyFacts.ublock === 'full')) return 'yes';
       return mv2 === 'full' ? 'yes' : mv2 === 'partial' || mv2 === 'temporary' ? 'partial' : 'no';
