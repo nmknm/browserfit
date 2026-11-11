@@ -4,6 +4,8 @@
 
 # Browserfit
 
+**Live site: [browserfit.nmki.workers.dev](https://browserfit.nmki.workers.dev/)**
+
 Detailed, sourced profiles of 125 web browsers across Windows, macOS, Linux, Android, iOS and ChromeOS, plus tools to compare them and find the one that fits you.
 
 Every profile lists what the browser is built on, which platforms and operating system versions it supports, how it handles privacy and security, and where each claim comes from. Scores are editorial assessments grounded in cited public sources, last reviewed November 2026.
