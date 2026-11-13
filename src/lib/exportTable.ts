@@ -33,7 +33,7 @@ export function compareTable(list: BrowserIndex[], os: OsId | null): Table {
   return { headers, rows };
 }
 
-const cell = (s: string) => s.replace(/\|/g, '\\|').replace(/\n/g, ' ');
+const cell = (s: string) => s.replace(/\\/g, '\\\\').replace(/\|/g, '\\|').replace(/\n/g, ' ');
 
 export function toMarkdown(t: Table, title?: string) {
   const line = (cells: string[]) => `| ${cells.map(cell).join(' | ')} |`;
