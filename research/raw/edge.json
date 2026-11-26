@@ -18,9 +18,9 @@
   "status": "active",
   "statusNote": "Chromium-based since January 2020; legacy EdgeHTML Edge replaced",
   "version": {
-    "current": "157.0.4341.42",
-    "date": "2026-11-05",
-    "upstream": "Chromium 157"
+    "current": "158.0.4370.45",
+    "date": "2026-11-25",
+    "upstream": "Chromium 158"
   },
   "channels": [
     "Stable",
@@ -122,14 +122,6 @@
   ],
   "timeline": [
     {
-      "date": "2015-07",
-      "event": "Original EdgeHTML-based Edge debuts with Windows 10"
-    },
-    {
-      "date": "2020-01",
-      "event": "Chromium-based Edge released"
-    },
-    {
       "date": "2025-07",
       "event": "Copilot Mode launched as an opt-in experimental mode"
     },
@@ -148,6 +140,10 @@
     {
       "date": "2026-11",
       "event": "Edge 157 (Nov 5): sign in with an Apple account, upgraded Copilot new tab page, fading tabs retired; Nov 16 update removes default trust for eMudhra roots"
+    },
+    {
+      "date": "2026-11",
+      "event": "Edge 158 (Nov 19): Remix page customisation, in-window workspace switching, Google account import anytime"
     }
   ],
   "switching": {
@@ -340,11 +336,6 @@
   },
   "sources": [
     {
-      "url": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-relnote-stable-channel",
-      "title": "Microsoft Edge release notes for Stable Channel",
-      "accessed": "2026-11-11"
-    },
-    {
       "url": "https://en.wikipedia.org/wiki/Microsoft_Edge",
       "title": "Microsoft Edge - Wikipedia",
       "accessed": "2026-10-29"
@@ -373,6 +364,11 @@
       "url": "https://www.androidauthority.com/microsoft-edge-extensions-android-3535402/",
       "title": "Android Authority: Edge extension store on Android",
       "accessed": "2026-10-29"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-relnote-stable-channel",
+      "title": "Microsoft Learn: Edge stable release notes",
+      "accessed": "2026-11-26"
     }
   ],
   "unverified": [
@@ -899,5 +895,5 @@
       "editorial"
     ]
   },
-  "lastVerified": "2026-11-11"
+  "lastVerified": "2026-11-26"
 }

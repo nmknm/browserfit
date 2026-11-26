@@ -1,39 +1,38 @@
 {
-  "checked": "2026-11-11",
+  "checked": "2026-11-26",
   "note": "Reference versions for the security patch-lag rule in scripts/build-data.mjs. Update by hand when a new stable ships; values come from this site's own research files.",
   "chromium": {
-    "major": 157,
+    "major": 158,
     "cadenceDays": 14,
-    "label": "Chrome 157 (157.0.8103.51, 2026-11-09)",
+    "label": "Chrome 158 (158.0.8127.88, 2026-11-23)",
     "source": {
       "url": "https://chromereleases.googleblog.com/",
       "title": "Chrome Releases blog",
-      "accessed": "2026-11-11"
+      "accessed": "2026-11-26"
     },
-    "note": "Chrome moved to a two-week cycle from Chrome 153 (2026-09-08)."
+    "note": "Chrome moved to a two-week cycle from Chrome 153 (2026-09-08). Chrome 159 was only in early stable for a small share of users on 2026-11-24."
   },
   "firefox": {
-    "major": 160,
+    "major": 161,
     "cadenceDays": 14,
     "supportedEsr": [
       115,
-      140,
       153
     ],
-    "label": "Firefox 160 (2026-11-10)",
+    "label": "Firefox 161 (2026-11-24)",
     "source": {
-      "url": "https://www.firefox.com/en-US/firefox/160.0/releasenotes/",
-      "title": "Firefox 160.0 release notes",
-      "accessed": "2026-11-11"
+      "url": "https://www.firefox.com/en-US/firefox/161.0/releasenotes/",
+      "title": "Firefox 161.0 release notes",
+      "accessed": "2026-11-26"
     },
-    "note": "Two-week cycle since Firefox 155 (2026-09-01). ESR 153 is the current ESR and ESR 115 serves legacy OSes; Tor Browser and Mullvad Browser 16.0 moved to ESR 153 (ESR 140 is kept in the list only for forks that have not moved; confirm at https://whattrainisitnow.com/)."
+    "note": "Two-week cycle since Firefox 155 (2026-09-01). ESR 153 is the current ESR and ESR 115 serves legacy OSes; ESR 140 is no longer listed by Mozilla (checked at https://product-details.mozilla.org/1.0/firefox_versions.json)."
   },
   "webkit": {
-    "label": "Safari 27.1 (2026-10-23)",
+    "label": "Safari 27.2 (2026-10-26)",
     "source": {
-      "url": "https://developer.apple.com/documentation/safari-release-notes/safari-27_1-release-notes",
-      "title": "Safari 27.1 Release Notes",
-      "accessed": "2026-11-11"
+      "url": "https://support.apple.com/en-us/100100",
+      "title": "Apple security releases",
+      "accessed": "2026-11-26"
     },
     "note": "WebKit security fixes ship with OS releases, so there is no separate major-version gap rule."
   }

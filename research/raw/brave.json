@@ -18,9 +18,9 @@
   "status": "active",
   "statusNote": "",
   "version": {
-    "current": "1.99.56",
-    "date": "2026-11-10",
-    "upstream": "Chromium 157"
+    "current": "1.100.59",
+    "date": "2026-11-24",
+    "upstream": "Chromium 158"
   },
   "channels": [
     "Release",
@@ -117,14 +117,6 @@
   ],
   "timeline": [
     {
-      "date": "2016-01",
-      "event": "First public release by Brendan Eich and Brian Bondy"
-    },
-    {
-      "date": "2019-11",
-      "event": "Brave 1.0 stable"
-    },
-    {
       "date": "2026-04",
       "event": "Brave Origin Nightly released"
     },
@@ -143,6 +135,10 @@
     {
       "date": "2026-11-02",
       "event": "New York Times and three other US papers sue Brave over alleged scraping for its search index, paywall bypass and ad blocking (allegations, early stage)"
+    },
+    {
+      "date": "2026-11",
+      "event": "Brave 1.100 (Nov 18) closes a .onion address leak; Nightly adds Android extensions behind a flag"
     }
   ],
   "switching": {
@@ -290,7 +286,7 @@
         "apk"
       ],
       "notes": [
-        "No extensions yet; work started Oct 2026 behind a flag (Canary first)"
+        "No extensions in stable builds; Nightly supports them behind a flag (Nov 2026)"
       ],
       "highlights": [
         "Shields, Leo, background play"
@@ -808,8 +804,8 @@
       "documented"
     ],
     "businessTrust": [
-      5,
-      "NYT and other papers sued over AI scraping and ad blocking (Nov 2026)",
+      2.5,
+      "Early backing from a fund co-founded by Peter Thiel of Palantir; publishers sued Brave (2026)",
       "editorial"
     ],
     "longevity": [
@@ -832,11 +828,6 @@
     {
       "url": "https://techcrunch.com/2026/11/02/new-york-times-and-other-outlets-sue-web-browser-brave-over-alleged-content-scraping/",
       "title": "TechCrunch: NYT and other outlets sue Brave",
-      "accessed": "2026-11-11"
-    },
-    {
-      "url": "https://brave.com/latest/",
-      "title": "Brave release notes",
       "accessed": "2026-11-11"
     },
     {
@@ -863,6 +854,16 @@
       "url": "https://github.com/brave/brave-browser/issues/59354",
       "title": "brave-browser#59354 Android extensions flag",
       "accessed": "2026-10-29"
+    },
+    {
+      "url": "https://brave.com/latest/",
+      "title": "Brave release notes",
+      "accessed": "2026-11-26"
+    },
+    {
+      "url": "https://techcrunch.com/2016/08/01/brave-the-ad-blocking-browser-from-former-mozilla-ceo-grabs-4-5-million/",
+      "title": "TechCrunch: Brave raises $4.5M seed round (2016)",
+      "accessed": "2026-11-26"
     }
   ],
   "unverified": [
@@ -872,5 +873,5 @@
     "Outcome of the Nov 2026 publisher lawsuits; Brave had not commented in the reports read"
   ],
   "confidence": "medium",
-  "lastVerified": "2026-11-11"
+  "lastVerified": "2026-11-26"
 }

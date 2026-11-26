@@ -18,7 +18,7 @@
   "statusNote": "",
   "version": {
     "current": "8.3",
-    "date": "2026-11-06",
+    "date": "2026-11-20",
     "upstream": "Chromium (8.3 snapshots track Chromium 156; exact base not verified)"
   },
   "channels": [
@@ -114,14 +114,6 @@
   ],
   "timeline": [
     {
-      "date": "2016-04",
-      "event": "Vivaldi 1.0 released"
-    },
-    {
-      "date": "2025-08",
-      "event": "Public pledge to keep AI out of Vivaldi"
-    },
-    {
       "date": "2026-05-21",
       "event": "Vivaldi 8.0: Unified design and layout presets"
     },
@@ -140,6 +132,10 @@
     {
       "date": "2026-11-06",
       "event": "Vivaldi 8.3: rebuilt ad and tracker blocker on desktop, Android and iOS; compact grid for pinned vertical tabs"
+    },
+    {
+      "date": "2026-11-13",
+      "event": "Vivaldi Enterprise: free management of Vivaldi for organisations on Windows, macOS and Linux"
     }
   ],
   "switching": {
@@ -581,9 +577,9 @@
       7
     ],
     "enterprisePolicies": [
-      "partial",
-      5,
-      "Chromium policies"
+      "yes",
+      7,
+      "Vivaldi Enterprise management (Nov 2026) plus Chromium policies"
     ],
     "kioskMode": [
       "partial",
@@ -850,6 +846,11 @@
       "url": "https://en.wikipedia.org/wiki/Vivaldi_(web_browser)",
       "title": "Wikipedia: Vivaldi (web browser)",
       "accessed": "2026-10-29"
+    },
+    {
+      "url": "https://piunikaweb.com/2026/11/13/vivaldi-enterprise-take-on-big-tech-free-privacy-focused-browser-management/",
+      "title": "PiunikaWeb: Vivaldi Enterprise",
+      "accessed": "2026-11-26"
     }
   ],
   "unverified": [
@@ -859,5 +860,5 @@
     "Chromium base of Vivaldi 8.3 and whether the 8.3 blocker adds new protection levels (only one secondary source read)"
   ],
   "confidence": "high",
-  "lastVerified": "2026-11-11"
+  "lastVerified": "2026-11-26"
 }

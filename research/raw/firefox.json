@@ -18,8 +18,8 @@
   "status": "active",
   "statusNote": "Release cadence moved to every 2 weeks starting with Firefox 155 (Sept 1, 2026). Built-in VPN data cap lifted Nov 10, 2026 to Jan 31, 2027",
   "version": {
-    "current": "160.0",
-    "date": "2026-11-10",
+    "current": "161.0",
+    "date": "2026-11-24",
     "upstream": "Gecko (ESR 153.7.0esr and ESR 115 (legacy OS) also supported)"
   },
   "channels": [
@@ -126,14 +126,6 @@
   ],
   "timeline": [
     {
-      "date": "2002-09",
-      "event": "Phoenix 0.1; renamed Firefox in 2004 (1.0 in Nov 2004)"
-    },
-    {
-      "date": "2025-03",
-      "event": "Firefox 136 ships vertical tabs; tab groups follow in 137 (April 2025)"
-    },
-    {
       "date": "2026-02",
       "event": "Firefox 148 adds AI controls with an option to block all generative AI"
     },
@@ -152,6 +144,10 @@
     {
       "date": "2026-11",
       "event": "Firefox 160 (Nov 10) adds Mini Window and Picture-in-Picture speed control; the free VPN data cap is lifted until Jan 31, 2027"
+    },
+    {
+      "date": "2026-11",
+      "event": "Firefox 161 (Nov 24): per-site VPN rules, classic themes, and a Fire button rolling out gradually"
     }
   ],
   "switching": {
@@ -404,6 +400,11 @@
       "url": "https://en.wikipedia.org/wiki/Firefox",
       "title": "Firefox - Wikipedia",
       "accessed": "2026-10-29"
+    },
+    {
+      "url": "https://www.firefox.com/en-US/firefox/161.0/releasenotes/",
+      "title": "Firefox 161.0 release notes",
+      "accessed": "2026-11-26"
     }
   ],
   "unverified": [
@@ -716,7 +717,7 @@
     "panicButton": [
       "yes",
       8,
-      "Forget button"
+      "Forget button; Fire button rolling out in 161"
     ],
     "downloadManager": [
       "yes",
@@ -937,5 +938,5 @@
       "editorial"
     ]
   },
-  "lastVerified": "2026-11-11"
+  "lastVerified": "2026-11-26"
 }

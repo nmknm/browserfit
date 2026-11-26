@@ -17,9 +17,9 @@
   "status": "early-access",
   "statusNote": "Embeddable engine with numbered 0.x releases and a demo browser (servoshell); not a daily-driver browser",
   "version": {
-    "current": "0.6.x (exact date unverified)",
-    "date": "2026-10",
-    "upstream": "Servo with SpiderMonkey 153"
+    "current": "0.8.0",
+    "date": "2026-11-09",
+    "upstream": "Servo (own engine, SpiderMonkey)"
   },
   "channels": [
     "Numbered releases",
@@ -121,6 +121,10 @@
     {
       "date": "2026-08",
       "event": "Servo 0.5 with faster text rendering; 0.6 adds CSS Grid, SpiderMonkey 153"
+    },
+    {
+      "date": "2026-11-09",
+      "event": "Servo 0.8.0 released"
     }
   ],
   "switching": {
@@ -264,6 +268,11 @@
       "url": "https://servo.org",
       "title": "Servo website",
       "accessed": "2026-10-29"
+    },
+    {
+      "url": "https://github.com/servo/servo/releases",
+      "title": "Servo releases",
+      "accessed": "2026-11-26"
     }
   ],
   "unverified": [
@@ -751,5 +760,5 @@
       "editorial"
     ]
   },
-  "lastVerified": "2026-10-29"
+  "lastVerified": "2026-11-26"
 }

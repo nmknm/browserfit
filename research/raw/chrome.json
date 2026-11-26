@@ -18,9 +18,9 @@
   "status": "active",
   "statusNote": "",
   "version": {
-    "current": "157.0.8103.51",
-    "date": "2026-11-09",
-    "upstream": "Chromium 157"
+    "current": "158.0.8127.88",
+    "date": "2026-11-23",
+    "upstream": "Chromium 158"
   },
   "channels": [
     "Stable",
@@ -119,14 +119,6 @@
   ],
   "timeline": [
     {
-      "date": "2008-09",
-      "event": "Chrome 1.0 released"
-    },
-    {
-      "date": "2025-07",
-      "event": "Chrome 138: MV2 extensions stop running; Chrome 139 removes the enterprise MV2 policy"
-    },
-    {
       "date": "2026-01",
       "event": "Gemini 3-powered \"auto browse\" announced for AI Pro/Ultra subscribers in the US"
     },
@@ -145,6 +137,10 @@
     {
       "date": "2026-11",
       "event": "Chrome 157 (Nov 3) fixes 213 security issues, 7 of them critical; enhanced autofill rolls out; Chrome 158 (due in two weeks) removes XSLT"
+    },
+    {
+      "date": "2026-11",
+      "event": "Chrome 158 (Nov 17) fixes 204 security issues; a Nov 23 update patches a critical sandbox escape (CVE-2026-134401)"
     }
   ],
   "switching": {
@@ -406,6 +402,11 @@
       "url": "https://thenewstack.io/chrome-two-week-releases/",
       "title": "The New Stack: Chrome moves to a two-week release cycle",
       "accessed": "2026-10-29"
+    },
+    {
+      "url": "https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_01734282054.html",
+      "title": "Chrome Releases: Stable update, Nov 23",
+      "accessed": "2026-11-26"
     }
   ],
   "unverified": [
@@ -939,5 +940,5 @@
       "editorial"
     ]
   },
-  "lastVerified": "2026-11-11"
+  "lastVerified": "2026-11-26"
 }

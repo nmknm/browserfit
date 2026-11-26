@@ -15,9 +15,9 @@
   "status": "active",
   "statusNote": "",
   "version": {
-    "current": "158.0.1-2",
-    "date": "2026-10-22",
-    "upstream": "Firefox 158.0.1"
+    "current": "161.0-1",
+    "date": "2026-11-25",
+    "upstream": "Firefox 161"
   },
   "channels": [
     "Stable"
@@ -120,6 +120,10 @@
     {
       "date": "2026-10-22",
       "event": "158.0.1-2 released"
+    },
+    {
+      "date": "2026-11-25",
+      "event": "LibreWolf 161.0-1 tagged, a day after Firefox 161"
     }
   ],
   "switching": {
@@ -754,6 +758,11 @@
       "url": "https://www.omgubuntu.co.uk/2026/02/firefox-148-released-ai-kill-switch",
       "title": "OMG Ubuntu: Firefox 148 AI kill switch",
       "accessed": "2026-10-29"
+    },
+    {
+      "url": "https://codeberg.org/librewolf/source/tags",
+      "title": "LibreWolf source tags",
+      "accessed": "2026-11-26"
     }
   ],
   "unverified": [
@@ -761,5 +770,5 @@
     "Whether LibreWolf disables passkeys/Widevine hardware paths on all platforms"
   ],
   "confidence": "medium",
-  "lastVerified": "2026-10-29"
+  "lastVerified": "2026-11-26"
 }

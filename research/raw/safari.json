@@ -16,11 +16,11 @@
   "paidNote": "iCloud+ needed for Private Relay",
   "releaseYear": 2003,
   "status": "active",
-  "statusNote": "Safari 27 shipped stable on Sept 14, 2026; Safari 27.1 followed on Oct 23, 2026; Safari 26.x remains on older macOS releases",
+  "statusNote": "Safari 27.2 shipped Oct 26, 2026; vertical tabs are in the 27.3 beta; Safari 26.x remains on older macOS releases",
   "version": {
-    "current": "27.1",
-    "date": "2026-10-23",
-    "upstream": "WebKit (Safari 27.1, released for iOS 27.1)"
+    "current": "27.2",
+    "date": "2026-10-26",
+    "upstream": "WebKit (Safari 27.2)"
   },
   "channels": [
     "Stable",
@@ -112,14 +112,6 @@
   ],
   "timeline": [
     {
-      "date": "2003-01",
-      "event": "Safari 1.0 debuts on Mac OS X"
-    },
-    {
-      "date": "2007-06",
-      "event": "Safari for Windows released (discontinued 2012) and iPhone ships Mobile Safari"
-    },
-    {
       "date": "2025-09",
       "event": "Safari 26 released with Liquid Glass design; Advanced Fingerprinting Protection expanded"
     },
@@ -138,6 +130,10 @@
     {
       "date": "2026-10",
       "event": "Safari 27.1 (Oct 23) with iOS 27.1 adds foldable-device PDF and Device Posture and Viewport Segments APIs behind flags"
+    },
+    {
+      "date": "2026-11",
+      "event": "Safari 27.3 beta (Nov 3) adds vertical tabs and a dark mode for any site; final release not yet out"
     }
   ],
   "switching": {
@@ -304,6 +300,11 @@
       "url": "https://www.macrumors.com/2026/08/20/macos-golden-gate-marks-the-end-of-an-era/",
       "title": "MacRumors: macOS Golden Gate marks the end of an era (Intel dropped)",
       "accessed": "2026-10-29"
+    },
+    {
+      "url": "https://9to5mac.com/2026/11/03/ios-27-3-and-macos-27-3-add-vertical-tabs-adaptive-dark-mode-and-more-to-safari/",
+      "title": "9to5Mac: Safari 27.3 beta",
+      "accessed": "2026-11-26"
     }
   ],
   "unverified": [
@@ -824,5 +825,5 @@
       "editorial"
     ]
   },
-  "lastVerified": "2026-11-11"
+  "lastVerified": "2026-11-26"
 }

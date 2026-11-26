@@ -17,11 +17,11 @@
   "paidNote": "Opera VPN Pro and agentic Opera Neon are separate paid products",
   "releaseYear": 1995,
   "status": "active",
-  "statusNote": "Opera 139 stable is the latest build confirmed; Opera 140 developer builds start the Opera One rebrand. Passed 100 million monthly desktop users in October 2026",
+  "statusNote": "Passed 100 million monthly desktop users in October 2026",
   "version": {
-    "current": "139",
-    "date": "2026-10-27",
-    "upstream": "Chromium 155.0.8059.85"
+    "current": "141",
+    "date": "2026-11-26",
+    "upstream": "Chromium 158.0.8127.3"
   },
   "channels": [
     "Stable",
@@ -113,18 +113,6 @@
   ],
   "timeline": [
     {
-      "date": "1995",
-      "event": "Opera originates at Telenor; public release in 1996"
-    },
-    {
-      "date": "2013-02",
-      "event": "Opera 15 switches to Chromium/Blink"
-    },
-    {
-      "date": "2023-06",
-      "event": "Opera One (Opera 100) launched with Aria and Tab Islands"
-    },
-    {
       "date": "2025-02",
       "event": "Opera Air released; Opera Neon agentic browser later in 2025"
     },
@@ -143,6 +131,10 @@
     {
       "date": "2026-11",
       "event": "Opera says its PC browsers passed 100 million monthly users in October 2026 (16% year on year)"
+    },
+    {
+      "date": "2026-11",
+      "event": "Opera 141 (Nov 26) moves to Chromium 158; 139 brought the Opera One rebrand to all users"
     }
   ],
   "switching": {
@@ -357,6 +349,11 @@
       "url": "https://www.ghacks.net/2026/06/16/google-to-end-manifest-v2-support-in-chrome-disabling-ublock-origin-and-other-ad-blockers/",
       "title": "gHacks: Google to end MV2 support (mentions Opera policy)",
       "accessed": "2026-10-29"
+    },
+    {
+      "url": "https://blogs.opera.com/desktop/2026/11/opera-141-stable/",
+      "title": "Opera blog: Opera 141 Stable",
+      "accessed": "2026-11-26"
     }
   ],
   "unverified": [
@@ -875,5 +872,5 @@
       "editorial"
     ]
   },
-  "lastVerified": "2026-11-11"
+  "lastVerified": "2026-11-26"
 }

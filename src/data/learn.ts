@@ -81,7 +81,7 @@ export const HISTORY: { year: number; title: string; detail: string }[] = [
   { year: 2022, title: 'Arc & IE retired', detail: 'The Browser Company’s Arc rethinks the sidebar; Internet Explorer is retired.' },
   { year: 2024, title: 'Ladybird & Zen', detail: 'Ladybird starts a non-profit independent engine; Zen brings Arc-style ideas to Firefox. iOS opens to other engines in the EU.' },
   { year: 2025, title: 'The AI browser wave', detail: 'Dia, Comet, Opera Neon and ChatGPT Atlas launch. Chrome begins disabling Manifest V2.' },
-  { year: 2026, title: 'MV2 ends in Chrome', detail: 'Chrome removes uBlock Origin; Edge follows. Atlas shuts down; Arc announces its end. Samsung Browser arrives on Windows.' },
+  { year: 2026, title: 'MV2 ends in Chrome', detail: 'Chrome removes uBlock Origin; Edge follows. Atlas shuts down; Arc announces its end. Samsung Browser arrives on Windows. Ladybird ships its first alpha.' },
 ];
 
 /** Engine lineage for the tree (parent → child). */

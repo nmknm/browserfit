@@ -17,8 +17,8 @@
   "status": "active",
   "statusNote": "",
   "version": {
-    "current": "16.0.2",
-    "date": "2026-11-10",
+    "current": "16.0.3",
+    "date": "2026-11-24",
     "upstream": "Firefox ESR 153"
   },
   "channels": [
@@ -112,14 +112,6 @@
   ],
   "timeline": [
     {
-      "date": "2008-01",
-      "event": "First Tor Browser Bundle"
-    },
-    {
-      "date": "2019-05",
-      "event": "Tor Browser for Android stable"
-    },
-    {
       "date": "2025",
       "event": "Tor Browser 15.0 first stable on Firefox ESR 140 (screen lock on Android)"
     },
@@ -138,6 +130,10 @@
     {
       "date": "2026-11-10",
       "event": "Tor Browser 16.0.1 and 16.0.2 (Android) point releases"
+    },
+    {
+      "date": "2026-11-24",
+      "event": "Tor Browser 16.0.3: Firefox ESR 153.8 with security fixes backported from Firefox 161"
     }
   ],
   "switching": {
@@ -800,6 +796,11 @@
       "url": "https://www.torproject.org/download/",
       "title": "Tor Project download",
       "accessed": "2026-10-29"
+    },
+    {
+      "url": "https://blog.torproject.org/new-release-tor-browser-1603/",
+      "title": "Tor Project blog: Tor Browser 16.0.3",
+      "accessed": "2026-11-26"
     }
   ],
   "unverified": [
@@ -809,5 +810,5 @@
     "Desktop version number after 16.0 (the blog listing names 16.0.1 and 16.0.2 for Nov 10; only 16.0.2 is Android-only)"
   ],
   "confidence": "high",
-  "lastVerified": "2026-11-11"
+  "lastVerified": "2026-11-26"
 }

@@ -15,89 +15,96 @@
   "price": "free",
   "releaseYear": 2022,
   "status": "alpha",
-  "statusNote": "Still pre-alpha: no public alpha shipped as of Oct 29, 2026 (Summer 2026 target missed); public PRs closed June 2026",
+  "statusNote": "First public alpha shipped Nov 23, 2026 for Apple silicon Macs and Linux; no Windows build yet and no security promises",
   "version": {
-    "current": "Pre-alpha (no numbered release)",
-    "date": "2026-10-06",
+    "current": "2026.47.8 (alpha)",
+    "date": "2026-11-24",
     "upstream": "LibWeb / LibJS (own engine)"
   },
   "channels": [
-    "Source builds (nightly)"
+    "Alpha (rolling)",
+    "Source builds"
   ],
-  "updateCadence": "Continuous development; no releases yet",
+  "updateCadence": "Rolling alpha: auto-updates on macOS; Linux updates come through the package manager",
   "website": "https://ladybird.org",
   "tags": [
     "independent-engine",
     "libweb",
     "open-source",
-    "pre-alpha",
+    "alpha",
     "rust-migration"
   ],
-  "pitch": "A brand-new independent browser engine, still pre-alpha.",
-  "summary": "A from-scratch, non-Chromium/non-Gecko browser engine and browser. Not yet usable day to day; the first alpha for Linux and macOS is expected but undated. Style/layout code is being ported from C++ to Rust.",
+  "pitch": "A brand-new independent browser engine, now in public alpha.",
+  "summary": "A browser and engine written from scratch, not based on Chromium, Gecko or WebKit. The first public alpha runs on Apple silicon Macs and Linux. Expect broken sites and crashes; there are no extensions, sync or import yet.",
   "bestFor": [
-    "Developers and contributors interested in a new engine",
+    "Early adopters willing to report bugs",
+    "Web developers testing against an independent engine",
     "Followers of the independent-engine movement"
   ],
   "notFor": [
-    "Anyone needing a daily browser",
-    "Windows users (only a teaser)",
-    "People expecting extensions or sync"
+    "Anyone needing a dependable or hardened daily browser",
+    "Windows, Intel Mac and phone users",
+    "People who need extensions, sync or DRM streaming"
   ],
   "pros": [
     {
       "title": "Truly independent engine",
-      "detail": "Not built on Chromium, Gecko or WebKit."
+      "detail": "HTML, CSS, layout, JavaScript and WebAssembly are all written from scratch."
     },
     {
       "title": "Open source non-profit",
-      "detail": "BSD-2-Clause under a non-profit."
+      "detail": "BSD-2-Clause, funded by sponsors and donations, with no ads or search deals."
     },
     {
-      "title": "Progress",
-      "detail": "Memory use cut about 80% in July 2026; private browsing and profiles landed."
+      "title": "Useful basics already",
+      "detail": "Vertical tab layouts, pinned tabs, profiles, private windows and an optional ad blocker."
     },
     {
-      "title": "No telemetry",
-      "detail": "No data collection by design."
+      "title": "Fast standards progress",
+      "detail": "The project says it passed Firefox’s Web Platform Tests subtest count in late November 2026."
     }
   ],
   "cons": [
     {
-      "title": "Pre-alpha",
-      "detail": "No official release; not suitable for browsing."
+      "title": "Alpha quality",
+      "detail": "Some sites do not work and the browser will occasionally crash."
     },
     {
-      "title": "Compatibility gaps",
-      "detail": "Many sites broken."
+      "title": "No security promises",
+      "detail": "The team says not to expect security guarantees yet."
     },
     {
-      "title": "Contribution freeze",
-      "detail": "Public PRs closed June 2026."
+      "title": "Missing ecosystem",
+      "detail": "No extensions, sync, import from other browsers or mobile apps."
     },
     {
-      "title": "No ecosystem",
-      "detail": "No extensions, sync or mobile."
+      "title": "Slower than the big engines",
+      "detail": "One third-party Speedometer 3.1 run scored 10.5 against Chrome’s 34.3."
+    },
+    {
+      "title": "No Windows build",
+      "detail": "Windows support is planned for a later stage."
     }
   ],
   "signatureFeatures": [
     "LibWeb engine",
-    "Rust migration of style/layout",
-    "Private browsing and profiles",
-    "Auto-updating ad filters (Oct 2026)"
+    "Per-site sandboxed processes",
+    "Optional built-in ad blocker",
+    "Vertical tab layouts",
+    "Profiles and private windows"
   ],
   "faq": [
     {
       "q": "Can I download Ladybird?",
-      "a": "Only by building from source; no official alpha has shipped yet."
+      "a": "Yes. Since Nov 23, 2026 ladybird.org/download offers a macOS disk image and Flatpak, deb and rpm packages for Linux."
     },
     {
-      "q": "When is the alpha?",
-      "a": "The target was summer 2026 for Linux and macOS and has slipped; no date announced. Beta expected 2027 and stable 2028 per Wikipedia."
+      "q": "Can I use it as my main browser?",
+      "a": "Not yet. It is an alpha with broken sites, occasional crashes and no security promises, so keep banking in another browser."
     },
     {
       "q": "Is there a Windows version?",
-      "a": "Only a teaser was shown in July 2026."
+      "a": "No. Windows support is planned for later; the alpha covers Apple silicon Macs and Linux."
     }
   ],
   "timeline": [
@@ -114,17 +121,17 @@
       "event": "Public pull-request queue closed ahead of alpha"
     },
     {
-      "date": "2026-07",
-      "event": "Windows version teased; memory use cut about 80%"
+      "date": "2026-11-23",
+      "event": "First public alpha for macOS and Linux"
     },
     {
-      "date": "2026-10",
-      "event": "Update: AI-assisted security fixes, auto-updating ad filters, leak patches"
+      "date": "2026-11-24",
+      "event": "2026.47.8 restores sound on macOS and fixes Linux DNS and several crashes"
     }
   ],
   "switching": {
     "imports": [],
-    "note": "No import tools yet."
+    "note": "No import from other browsers yet."
   },
   "alternatives": [
     "servo",
@@ -163,54 +170,51 @@
       "note": "No AI features"
     },
     "privacy": {
-      "defaults": "No telemetry; ad filters auto-updating",
-      "telemetry": "None",
+      "defaults": "No ads or monetisation; built-in ad blocker is optional",
+      "telemetry": "Optional crash reports you can review first",
       "jurisdiction": "US"
     }
   },
   "spec": {
-    "defaultSearch": "Configurable (unverified)",
-    "telemetry": "None",
+    "defaultSearch": "None preset (you choose at first launch)",
+    "telemetry": "Optional crash reports",
     "drm": "None",
-    "codecs": "Limited",
-    "sandbox": "Multi-process, sandboxing in progress",
-    "patchSpeed": "Source-only",
+    "codecs": "H.264, HEVC, VP9, AV1, AAC (some from the system)",
+    "sandbox": "Per-site sandboxed processes; hardening in progress, no security promises",
+    "patchSpeed": "Rolling alpha updates",
     "languages": "English"
   },
   "platforms": {
     "linux": {
       "status": "alpha",
-      "minOs": "Build from source",
+      "minOs": "Flatpak, Ubuntu 24.04+ or Fedora 44+",
       "arch": [
-        "x64"
+        "x64",
+        "arm64"
       ],
-      "stores": [],
+      "stores": [
+        "deb",
+        "rpm"
+      ],
       "notes": [
-        "Pre-alpha; first public alpha targeted for Linux and macOS"
+        "Flatpak from Ladybird’s own repository is the recommended install",
+        "apt packages for Ubuntu 24.04, 26.04 and 26.10; rpm packages for Fedora 44 and 45"
       ],
       "highlights": [],
       "scoreDelta": {}
     },
     "macos": {
       "status": "alpha",
-      "minOs": "Build from source",
+      "minOs": "macOS 14.4 (Apple silicon)",
       "arch": [
         "arm64"
       ],
-      "stores": [],
-      "notes": [
-        "Pre-alpha"
+      "stores": [
+        "official-installer"
       ],
-      "highlights": [],
-      "scoreDelta": {}
-    },
-    "windows": {
-      "status": "alpha",
-      "minOs": "n/a",
-      "arch": [],
-      "stores": [],
       "notes": [
-        "Only a development teaser (July 2026); no builds"
+        "About 70 MB disk image; updates itself",
+        "No Intel Mac build"
       ],
       "highlights": [],
       "scoreDelta": {}
@@ -218,41 +222,57 @@
   },
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/Ladybird_(web_browser)",
-      "title": "Ladybird - Wikipedia",
-      "accessed": "2026-10-29"
+      "url": "https://ladybird.org/posts/alpha",
+      "title": "Ladybird: now in alpha",
+      "accessed": "2026-11-26"
     },
     {
-      "url": "https://piunikaweb.com/2026/10/06/ladybird-browser-alpha-update/",
-      "title": "PiunikaWeb: Ladybird nears alpha (Oct 2026)",
-      "accessed": "2026-10-29"
+      "url": "https://github.com/LadybirdBrowser/ladybird/releases",
+      "title": "Ladybird releases",
+      "accessed": "2026-11-26"
     },
     {
-      "url": "https://piunikaweb.com/2026/06/05/ladybird-browser-closes-public-contributions/",
-      "title": "PiunikaWeb: Ladybird closes public contributions",
-      "accessed": "2026-10-29"
+      "url": "https://download.ladybird.org/releases.json",
+      "title": "Ladybird package list",
+      "accessed": "2026-11-26"
     },
     {
-      "url": "https://piunikaweb.com/2026/07/23/ladybird-teases-windows-version/",
-      "title": "PiunikaWeb: Ladybird teases Windows",
-      "accessed": "2026-10-29"
+      "url": "https://www.omgubuntu.co.uk/2026/11/ladybird-browser-enters-alpha",
+      "title": "OMG! Ubuntu: Ladybird reaches alpha",
+      "accessed": "2026-11-26"
     },
     {
-      "url": "https://ladybird.org",
-      "title": "Ladybird website",
-      "accessed": "2026-10-29"
+      "url": "https://www.bitdoze.com/ladybird-browser-alpha-review/",
+      "title": "Bitdoze: Ladybird alpha tests",
+      "accessed": "2026-11-26"
+    },
+    {
+      "url": "https://piunikaweb.com/2026/11/26/ladybird-passes-firefox-wpt-2026-47-8-alpha/",
+      "title": "PiunikaWeb: 2026.47.8 and test results",
+      "accessed": "2026-11-26"
+    },
+    {
+      "url": "https://ladybird.org/newsletter/2026-10-31",
+      "title": "This Month in Ladybird: October 2026",
+      "accessed": "2026-11-26"
+    },
+    {
+      "url": "https://ladybird.org/newsletter/2026-09-30",
+      "title": "This Month in Ladybird: September 2026",
+      "accessed": "2026-11-26"
     }
   ],
   "unverified": [
-    "Beta/stable dates (Wikipedia only)",
-    "Default search",
-    "Exact Rust migration extent"
+    "Beta (2027) and stable (2028) dates are press reports",
+    "Speed and memory figures come from single third-party tests",
+    "Screenshot tools and keyboard shortcut options"
   ],
   "confidence": "medium",
   "features": {
     "trackingProtection": [
       "partial",
-      3
+      4,
+      "Opt-in tracking lists and Global Privacy Control"
     ],
     "fingerprintProtection": [
       "no",
@@ -263,8 +283,9 @@
       0
     ],
     "doh": [
-      "no",
-      0
+      "partial",
+      4,
+      "Custom DNS over TLS with DNSSEC; no DNS over HTTPS"
     ],
     "torWindows": [
       "no",
@@ -275,8 +296,9 @@
       0
     ],
     "cookieIsolation": [
-      "no",
-      0
+      "yes",
+      7,
+      "Third-party cookies and cache kept separate per site"
     ],
     "queryStripping": [
       "no",
@@ -285,37 +307,41 @@
     "telemetryOptOut": [
       "yes",
       10,
-      "No telemetry"
+      "Crash reports are opt-in per report"
     ],
     "privateHardening": [
       "partial",
       3,
-      "Private browsing shipped"
+      "Private windows"
     ],
     "adBlocker": [
-      "partial",
-      4,
-      "Auto-updating ad filters (Oct 2026)"
+      "yes",
+      6,
+      "Built in, off by default (EasyList-style lists)"
     ],
     "cosmeticFiltering": [
-      "no",
-      0
+      "partial",
+      4,
+      "Supports a subset of element-hiding rules"
     ],
     "customFilterLists": [
-      "no",
-      0
+      "yes",
+      7,
+      "Add list addresses, import files or write rules"
     ],
     "youtubeAds": [
       "no",
       0
     ],
     "cookieBanners": [
-      "no",
-      0
+      "partial",
+      3,
+      "Opt-in cookie-notice filter lists"
     ],
     "verticalTabs": [
-      "no",
-      0
+      "yes",
+      6,
+      "Side and sidebar tab layouts"
     ],
     "tabGroups": [
       "no",
@@ -338,12 +364,12 @@
       0
     ],
     "tabSearch": [
-      "no",
-      0
+      "yes",
+      6
     ],
     "pinnedTabs": [
-      "no",
-      0
+      "yes",
+      6
     ],
     "tabTiling": [
       "no",
@@ -362,8 +388,8 @@
       0
     ],
     "pip": [
-      "no",
-      0
+      "yes",
+      5
     ],
     "screenshots": [
       "no",
@@ -431,8 +457,8 @@
     ],
     "profiles": [
       "yes",
-      4,
-      "Profiles shipped"
+      5,
+      "Separate profiles"
     ],
     "passwordManager": [
       "no",
@@ -455,16 +481,18 @@
       0
     ],
     "hevc": [
-      "no",
-      0
+      "partial",
+      5,
+      "Uses the system decoder (VideoToolbox or FFmpeg)"
     ],
     "av1": [
-      "no",
-      0
+      "yes",
+      6
     ],
     "hwDecode": [
-      "no",
-      0
+      "yes",
+      6,
+      "VideoToolbox on macOS, Vulkan on Linux"
     ],
     "aiAssistant": [
       "no",
@@ -512,223 +540,227 @@
       0
     ],
     "downloadManager": [
-      "no",
-      0
+      "yes",
+      5,
+      "Downloads panel"
     ],
     "customThemes": [
-      "no",
-      0
+      "partial",
+      3,
+      "Dark mode and accent colours"
     ],
     "customSearchEngines": [
-      "partial",
-      3
+      "yes",
+      8,
+      "Add your own search and suggestion addresses"
     ],
     "devtools": [
-      "partial",
-      2
+      "yes",
+      6,
+      "Firefox DevTools client"
     ]
   },
   "scores": {
     "jsSpeed": [
-      3,
-      "LibJS is far slower than V8/JSC",
-      "editorial"
+      3.5,
+      "New JIT; one Speedometer 3.1 run was under a third of Chrome’s score",
+      "documented"
     ],
     "pageLoad": [
-      3,
-      "Many sites render incompletely",
+      4,
+      "Most pages render well but load slower than in major browsers",
       "editorial"
     ],
     "networkSpeed": [
       4,
-      "Basic HTTP stack",
+      "Caches and fetches in per-site processes; speed not measured",
       "editorial"
     ],
     "startup": [
       8,
-      "Light",
+      "Small, lean app; startup not measured",
       "editorial"
     ],
     "smoothness": [
-      3,
-      "Early rendering",
-      "editorial"
+      4,
+      "Smooth scrolling added in October; video can still stutter",
+      "documented"
     ],
     "graphics": [
-      2,
-      "Limited WebGL/WebGPU",
-      "editorial"
+      3.5,
+      "WebGL and WebGL2 work; no WebGPU",
+      "documented"
     ],
     "memory": [
-      5,
-      "Memory cut about 80% in July 2026",
+      4.5,
+      "Multi-process; a four-tab test used about 1.5 GB resident",
       "documented"
     ],
     "cpu": [
       4,
-      "Unoptimised",
+      "Hardware video decoding, but the engine is still being tuned",
       "editorial"
     ],
     "battery": [
-      3,
-      "Unoptimised",
+      4,
+      "Hidden windows stop drawing and video decodes in hardware; unmeasured",
       "editorial"
     ],
     "resourceControls": [
-      1,
-      "None",
-      "editorial"
+      1.5,
+      "Task Manager can end processes; no tab sleeping",
+      "documented"
     ],
     "lowEnd": [
-      4,
-      "Unoptimised",
+      3.5,
+      "Memory use and speed make it a poor fit for old machines",
       "editorial"
     ],
     "installSize": [
-      7,
-      "Small source build",
-      "editorial"
+      9,
+      "About 70 MB macOS download",
+      "documented"
     ],
     "privacyDefaults": [
-      7,
-      "No telemetry",
+      7.5,
+      "Third-party cookies kept per site; no search deals; ad blocking is opt-in",
       "documented"
     ],
     "blocking": [
-      4,
-      "Auto-updating filters",
+      6,
+      "Opt-in EasyList-style lists, custom rules and per-site toggle",
       "documented"
     ],
     "fingerprinting": [
-      3,
-      "Not hardened",
+      2,
+      "No fingerprinting protection, and a rare engine stands out",
       "editorial"
     ],
     "securityHardening": [
-      4,
-      "Sandboxing in progress, unproven",
-      "editorial"
+      4.5,
+      "Sandboxed per-site processes, but no security promises yet",
+      "documented"
     ],
     "patchSpeed": [
-      3,
-      "Source builds only",
-      "editorial"
+      6,
+      "Rolling alpha that updates itself; fixes shipped within a day",
+      "documented"
     ],
     "telemetry": [
       10,
-      "None",
+      "Only crash reports you review and choose to send",
       "documented"
     ],
     "lookCustom": [
-      1,
-      "Minimal",
-      "editorial"
+      4,
+      "Three tab layouts, accent colour, forced dark mode",
+      "documented"
     ],
     "behaviourCustom": [
-      1,
-      "Minimal",
-      "editorial"
+      3,
+      "Per-site permissions and startup options; no shortcut editing",
+      "documented"
     ],
     "advancedSettings": [
-      2,
-      "Minimal",
-      "editorial"
+      3,
+      "Custom DNS, DNSSEC and filter rules; no flags page",
+      "documented"
     ],
     "tabManagement": [
-      3,
-      "Basic tabs",
-      "editorial"
+      5,
+      "Vertical and pinned tabs, tab search, session restore; no groups",
+      "documented"
     ],
     "searchFreedom": [
-      3,
-      "Limited",
-      "editorial"
+      8,
+      "Ten engines or your own, with none preset",
+      "documented"
     ],
     "downloads": [
-      2,
-      "Basic",
-      "editorial"
+      5,
+      "Downloads panel with history, pause and resume",
+      "documented"
     ],
     "productivity": [
-      1,
-      "None",
-      "editorial"
+      2.5,
+      "Picture-in-picture and bookmarks; no reader mode or screenshots",
+      "documented"
     ],
     "media": [
-      2,
-      "Limited",
-      "editorial"
+      4,
+      "H.264, HEVC and AV1 with hardware decoding; no DRM streaming",
+      "documented"
     ],
     "translation": [
       0,
-      "None",
+      "Not available in the alpha",
       "documented"
     ],
     "extras": [
       0,
-      "None",
+      "No VPN, mail, feeds or wallet",
       "documented"
     ],
     "extensions": [
       0,
-      "None",
+      "No extension system",
       "documented"
     ],
     "sync": [
       0,
-      "None",
+      "No sync",
       "documented"
     ],
     "passwords": [
       0,
-      "None",
+      "No password manager",
       "documented"
     ],
     "mobileApps": [
       0,
-      "None",
+      "No mobile versions",
       "documented"
     ],
     "webCompat": [
-      3,
-      "Pre-alpha engine",
-      "editorial"
+      4.5,
+      "High test pass rate, but some real sites still break",
+      "documented"
     ],
     "devTools": [
-      2,
-      "Minimal",
-      "editorial"
+      5,
+      "Firefox DevTools client with inspector, debugger, network and storage",
+      "documented"
     ],
     "accessibility": [
-      2,
-      "Early",
-      "editorial"
+      2.5,
+      "First VoiceOver and Orca screen reader support",
+      "documented"
     ],
     "openSource": [
       10,
-      "BSD-2-Clause, non-profit",
+      "BSD-2-Clause, run by a non-profit",
       "documented"
     ],
     "businessTrust": [
       9,
-      "Non-profit, independent",
+      "Non-profit funded by sponsors and donations",
       "editorial"
     ],
     "longevity": [
-      6,
-      "Strong momentum, no release yet",
+      6.5,
+      "First alpha shipped with steady monthly progress",
       "editorial"
     ],
     "ai": [
       0,
-      "None",
+      "No AI features",
       "documented"
     ],
     "beginnerFriendly": [
-      1,
-      "Source build only",
+      3,
+      "Easy to install and set up, but an alpha",
       "editorial"
     ]
   },
-  "lastVerified": "2026-10-29"
+  "lastVerified": "2026-11-26"
 }

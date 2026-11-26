@@ -15,8 +15,8 @@
   "status": "active",
   "statusNote": "",
   "version": {
-    "current": "16.0",
-    "date": "2026-11-06",
+    "current": "16.0.3",
+    "date": "2026-11-24",
     "upstream": "Firefox ESR 153"
   },
   "channels": [
@@ -123,6 +123,10 @@
     {
       "date": "2026-11-06",
       "event": "Mullvad Browser 16.0: Firefox ESR 153 base, redesigned Settings, Quad9 default encrypted DNS, Clear Private Session flame button, native Linux ARM64"
+    },
+    {
+      "date": "2026-11-24",
+      "event": "Mullvad Browser 16.0.3 security update"
     }
   ],
   "switching": {
@@ -740,6 +744,11 @@
       "url": "https://versionping.app/products/mullvad-browser",
       "title": "versionping Mullvad Browser",
       "accessed": "2026-10-29"
+    },
+    {
+      "url": "https://github.com/mullvad/mullvad-browser/releases",
+      "title": "Mullvad Browser releases",
+      "accessed": "2026-11-26"
     }
   ],
   "unverified": [
@@ -749,5 +758,5 @@
     "Minimum OS versions for 16.0 (not listed on the release post)"
   ],
   "confidence": "medium",
-  "lastVerified": "2026-11-11"
+  "lastVerified": "2026-11-26"
 }

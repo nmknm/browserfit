@@ -17,9 +17,9 @@
   "status": "active",
   "statusNote": "Bare-bones upstream; no official auto-updating consumer installer",
   "version": {
-    "current": "156.0.8078.x",
-    "date": "2026-10-27",
-    "upstream": "Chromium 156 (official snapshots and distro builds; mirrors Chrome Stable)"
+    "current": "158.0.8127.88",
+    "date": "2026-11-23",
+    "upstream": "Chromium 158 (official snapshots and distro builds; mirrors Chrome Stable)"
   },
   "channels": [
     "Snapshots (continuous)",
@@ -106,10 +106,6 @@
   ],
   "timeline": [
     {
-      "date": "2008-09",
-      "event": "Chromium open-sourced with Chrome 1.0"
-    },
-    {
       "date": "2021",
       "event": "Google blocks Chrome sync in Chromium builds"
     },
@@ -128,6 +124,10 @@
     {
       "date": "2026-10",
       "event": "Chromium 156 stable branch (156.0.8078.x); 157 snapshots appear Oct 13"
+    },
+    {
+      "date": "2026-11",
+      "event": "Chromium 158 reaches the stable branch; 158.0.8127.88 patches a critical sandbox escape"
     }
   ],
   "switching": {
@@ -335,6 +335,11 @@
       "url": "https://thenewstack.io/chrome-two-week-releases/",
       "title": "The New Stack: Chrome two-week releases",
       "accessed": "2026-10-29"
+    },
+    {
+      "url": "https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_01734282054.html",
+      "title": "Chrome Releases: Stable update, Nov 23",
+      "accessed": "2026-11-26"
     }
   ],
   "unverified": [
@@ -835,5 +840,5 @@
       "editorial"
     ]
   },
-  "lastVerified": "2026-10-29"
+  "lastVerified": "2026-11-26"
 }

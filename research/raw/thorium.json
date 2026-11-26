@@ -17,9 +17,9 @@
   "status": "active",
   "statusNote": "Original maintainer Alex313031 has been unavailable since early 2026; collaborator gz83 ships builds labelled Beta on his fork while Alex has not officially released them",
   "version": {
-    "current": "M156.0.8078.28",
-    "date": "2026-10-11",
-    "upstream": "Chromium 156"
+    "current": "M158.0.8127.41 (beta)",
+    "date": "2026-11-20",
+    "upstream": "Chromium 158"
   },
   "channels": [
     "Beta (gz83 fork builds)",
@@ -108,10 +108,6 @@
   ],
   "timeline": [
     {
-      "date": "2023",
-      "event": "Thorium first published by Alex313031 as an optimized Chromium fork"
-    },
-    {
       "date": "2026-02",
       "event": "Last Alex313031 release: M138.0.7204.303 (Chromium LTS base)"
     },
@@ -130,6 +126,10 @@
     {
       "date": "2026-10",
       "event": "M156.0.8078.28 released (2026-10-11)"
+    },
+    {
+      "date": "2026-11",
+      "event": "M158 beta builds published by collaborator gz83"
     }
   ],
   "switching": {
@@ -797,6 +797,11 @@
       "url": "https://www.techspot.com/downloads/7612-thorium-browser.html",
       "title": "TechSpot Thorium download page",
       "accessed": "2026-10-29"
+    },
+    {
+      "url": "https://github.com/Alex313031/thorium/releases",
+      "title": "Thorium releases",
+      "accessed": "2026-11-26"
     }
   ],
   "unverified": [
@@ -807,5 +812,5 @@
     "Translation and Chromium vertical-tab/split-view flags in current builds"
   ],
   "confidence": "medium",
-  "lastVerified": "2026-10-29"
+  "lastVerified": "2026-11-26"
 }

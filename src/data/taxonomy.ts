@@ -205,7 +205,7 @@ export const OSES: OsInfo[] = [
   { id: 'macos', name: 'macOS', short: 'Mac', kind: 'desktop', rules: ['Safari is preinstalled and gets the best battery life on Apple silicon.', 'Some newer browsers are Apple-silicon only.'] },
   { id: 'linux', name: 'Linux', short: 'Linux', kind: 'desktop', rules: ['Flatpak and Snap builds may restrict hardware video decoding or native messaging.', 'Distro repositories sometimes lag official builds.'] },
   { id: 'android', name: 'Android', short: 'Android', kind: 'mobile', rules: ['Browsers bring their own engine.', 'Extensions are possible: Firefox, Edge, Vivaldi, Titanium, Bare, Quetta and Lemur support them.', 'Not every browser is on Google Play; some use F-Droid or GitHub.'] },
-  { id: 'ios', name: 'iOS & iPadOS', short: 'iOS', kind: 'mobile', rules: ['Every iOS browser uses Apple’s WebKit engine.', 'EU rules allow other engines on iPhone, but no Blink or Gecko browser has shipped as of Oct 2026.', 'Extensions are limited to Safari Web Extensions (Safari, Orion and a few others).'] },
+  { id: 'ios', name: 'iOS & iPadOS', short: 'iOS', kind: 'mobile', rules: ['Every iOS browser uses Apple’s WebKit engine.', 'EU rules allow other engines on iPhone, but no Blink or Gecko browser has shipped as of Nov 2026.', 'Extensions are limited to Safari Web Extensions (Safari, Orion and a few others).'] },
   { id: 'chromeos', name: 'ChromeOS', short: 'ChromeOS', kind: 'desktop', rules: ['Chrome is built in; Android browsers can run from Google Play.', 'Linux apps (Crostini) can run Linux desktop browsers.'] },
 ];
 export const OS_BY_ID = Object.fromEntries(OSES.map((o) => [o.id, o])) as Record<OsId, OsInfo>;

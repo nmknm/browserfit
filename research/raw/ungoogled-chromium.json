@@ -17,9 +17,9 @@
   "status": "active",
   "statusNote": "Linux builds first; Windows and macOS binaries come from community builders and can lag",
   "version": {
-    "current": "156.0.8078.73-1",
-    "date": "2026-10-28",
-    "upstream": "Chromium 156"
+    "current": "158.0.8127.88-1",
+    "date": "2026-11-24",
+    "upstream": "Chromium 158"
   },
   "channels": [
     "Stable"
@@ -120,6 +120,10 @@
     {
       "date": "2026-10-28",
       "event": "156.0.8078.73-1 for Linux"
+    },
+    {
+      "date": "2026-11-24",
+      "event": "158.0.8127.88-1 for Linux"
     }
   ],
   "switching": {
@@ -724,11 +728,6 @@
   },
   "sources": [
     {
-      "url": "https://github.com/ungoogled-software/ungoogled-chromium/releases",
-      "title": "ungoogled-chromium releases",
-      "accessed": "2026-10-29"
-    },
-    {
       "url": "https://en.wikipedia.org/wiki/Ungoogled_Chromium",
       "title": "Ungoogled Chromium (Wikipedia)",
       "accessed": "2026-10-29"
@@ -747,6 +746,11 @@
       "url": "https://www.softpedia.com/get/Internet/Browsers/UnGoogled-Chromium.shtml",
       "title": "Softpedia: UnGoogled Chromium",
       "accessed": "2026-10-29"
+    },
+    {
+      "url": "https://github.com/ungoogled-software/ungoogled-chromium/releases",
+      "title": "ungoogled-chromium releases",
+      "accessed": "2026-11-26"
     }
   ],
   "unverified": [
@@ -755,5 +759,5 @@
     "Android availability (not found)"
   ],
   "confidence": "medium",
-  "lastVerified": "2026-10-29"
+  "lastVerified": "2026-11-26"
 }
