@@ -3,7 +3,7 @@ import { HashRouter, Route, Routes } from 'react-router-dom';
 import { MotionConfig } from 'motion/react';
 import { AppProvider } from './lib/store';
 import { Layout } from './components/layout/Layout';
-import { RouteBoundary } from './components/ErrorBoundary';
+import { AppBoundary, RouteBoundary } from './components/ErrorBoundary';
 
 const Home = lazy(() => import('./routes/Home'));
 const Browsers = lazy(() => import('./routes/Browsers'));
@@ -60,6 +60,7 @@ export default function App() {
   return (
     <MotionConfig reducedMotion="user">
       <HashRouter>
+        <AppBoundary>
         <AppProvider>
           <Layout>
             <RouteBoundary>
@@ -112,6 +113,7 @@ export default function App() {
             </RouteBoundary>
           </Layout>
         </AppProvider>
+        </AppBoundary>
       </HashRouter>
     </MotionConfig>
   );

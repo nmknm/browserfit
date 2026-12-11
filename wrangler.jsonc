@@ -4,5 +4,7 @@
   "assets": {
     "directory": "./dist",
     "not_found_handling": "404-page"
-  }
+  },
+  // Cloudflare's pull request previews (npx wrangler preview) need this block; empty means previews use the settings above.
+  "previews": {}
 }

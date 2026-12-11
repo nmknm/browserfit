@@ -1,3 +1,5 @@
+import { readLocal } from './store';
+
 /** Everything the site keeps on this device lives under `bf-*` keys, plus the theme choice. */
 const OWN = (key: string) => key.startsWith('bf-') || key === 'bs-theme';
 const MAX_BYTES = 1_500_000;
@@ -94,14 +96,7 @@ export function takeFlash() {
   }
 }
 
-const parse = <T,>(key: string, fallback: T): T => {
-  try {
-    const raw = read(key);
-    return raw == null ? fallback : (JSON.parse(raw) as T);
-  } catch {
-    return fallback;
-  }
-};
+const parse = readLocal;
 
 const plural = new Intl.PluralRules('en');
 const noun = (n: number, one: string, other: string) => `${n} ${plural.select(n) === 'one' ? one : other}`;

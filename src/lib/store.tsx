@@ -2,10 +2,25 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useRef, use
 import type { OsId } from './types';
 import { BROWSER_BY_ID } from './data';
 
+const kindOf = (v: unknown) => (v === null ? 'null' : Array.isArray(v) ? 'array' : typeof v);
+
+/**
+ * Stored values can be stale, hand-edited or restored from a backup, so one is used only when it has the shape of
+ * its fallback: an array for an array, a plain object for an object, and so on. Arrays also lose empty entries.
+ * A null fallback accepts any value, because its callers already read it with optional chaining.
+ */
+export function fitsFallback<T>(value: unknown, fallback: T): value is T {
+  if (fallback === null) return true;
+  return kindOf(value) === kindOf(fallback) && (typeof value !== 'number' || Number.isFinite(value));
+}
+
 export function readLocal<T>(key: string, fallback: T): T {
   try {
     const raw = localStorage.getItem(key);
-    return raw == null ? fallback : (JSON.parse(raw) as T);
+    if (raw == null) return fallback;
+    const value: unknown = JSON.parse(raw);
+    if (!fitsFallback(value, fallback)) return fallback;
+    return (Array.isArray(value) ? value.filter((x) => x != null) : value) as T;
   } catch {
     return fallback;
   }

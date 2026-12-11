@@ -189,16 +189,22 @@ export default function You() {
     setRunning(false);
   };
 
-  const runBench = () => {
+  const runBench = async () => {
     setBenchRunning(true);
-    setTimeout(() => {
-      const r: Bench = { js: benchJs(), dom: benchDom(), canvas: benchCanvas(), at: new Date().toLocaleString() };
-      setBench(r);
-      const h = [r, ...history].slice(0, 5);
-      setHistory(h);
-      writeLocal('bf-bench', h);
-      setBenchRunning(false);
-    }, 50);
+    // Each test holds the page for about 0.6 s, so give the browser a frame between them instead of one long freeze.
+    const frame = () => new Promise<void>((done) => setTimeout(done, 50));
+    await frame();
+    const js = benchJs();
+    await frame();
+    const dom = benchDom();
+    await frame();
+    const canvas = benchCanvas();
+    const r: Bench = { js, dom, canvas, at: new Date().toLocaleString() };
+    setBench(r);
+    const h = [r, ...history].slice(0, 5);
+    setHistory(h);
+    writeLocal('bf-bench', h);
+    setBenchRunning(false);
   };
 
   const groups = [...new Set(TESTS.map((t) => t.group))];
