@@ -1,6 +1,10 @@
+# No other site may show Browserfit in a frame, and the page never asks for camera, microphone or location.
 /*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: DENY
+  Content-Security-Policy: frame-ancestors 'none'; base-uri 'self'; object-src 'none'
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
 
 # Vite renames these files whenever their content changes, so they can be cached for good.
 /assets/*
